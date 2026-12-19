@@ -1,0 +1,14 @@
+SCENE CONTEXT: 12 seconds, multi-shot epic sakuga sequence, high-budget theatrical anime. National high-jump final at golden hour. Nao (from the reference images) attempts the impossible height; this is the climax of her life.
+CHARACTER: Nao, 23, slim long-limbed Japanese woman, straight black hair in a low short ponytail with loose strands, small mole under left eye, plain white athletics crop top, navy briefs, blank white bib with no number, plain white spikes, a short lemon-yellow elastic loop on her left wrist. Identical in every shot.
+LOCATION: red curved run-up, two cold white uprights holding a lemon-yellow crossbar impossibly high, deep-blue landing mat, enormous gold-and-violet sky with towering cumulus, the low sun right beside the bar, stands a soft gold blur.
+SHOTS (hard cuts between shots):
+0:00-0:02 extreme low angle at track level, slow motion: her spike plants hard into the red track, a burst of red grit and dust explodes toward camera, backlit gold.
+0:02-0:04 side tracking, full speed: takeoff, smear frames on legs and arms, speed lines, ponytail whipping, the yellow bar rushing into frame.
+0:04-0:08 camera orbits 180 degrees around her at the apex: her back arches over the lemon-yellow bar in a perfect Fosbury curve silhouetted against the blazing sun, hexagonal lens flare, volumetric god rays, floating dust, multiple after-images of her arms trailing, hair suspended, time almost stopped.
+0:08-0:09 one held impact frame: flat graphic color field, black silhouette arc over the single bright yellow line, white sun.
+0:09-0:12 top-down: she falls back into the deep-blue mat which sinks and rebounds, the yellow bar above trembles and stays; white and pale-gold confetti bursts across frame as the crowd erupts.
+PHYSICS: real high-jump mechanics, J-curve, one explosive plant, heels flick clear last; the bar is rigid and never bends.
+LIGHTING: extreme contrast, blazing backlight, gold rim light on hair and skin, deep shadows, bloom.
+STYLE: modern high-budget TV anime, thin precise line art, soft gradients over cel shadows, rim light, smear frames, after-images, speed lines, character animation on twos, camera energy, Shinkai-style hyper-detailed sky.
+QUALITY: 1080p, stable face and outfit, consistent left-to-right screen direction, no extra limbs.
+POSITIVE CONSTRAINTS: asymmetric thirds; lemon yellow only on the crossbar and wrist loop; no text, no numbers, no logos, no real people; hard cuts only.

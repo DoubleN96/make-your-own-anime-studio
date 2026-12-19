@@ -1,5 +1,5 @@
 # Plantilla de prompt multiplano (Higgsfield, Kling, Seedance)
-Estructura por secciones para escribir un prompt de vídeo de 15–75 s con varios planos. Está descrita con nuestras palabras a partir de cómo se organizan los buenos prompts multiplano; no contiene prompts de terceros.
+Estructura por secciones para escribir un prompt de vídeo de 15–75 s con varios planos. Estructura inspirada en un prompt publicado por Tudor Morari (@tudormorari) en Higgsfield: https://higgsfield.ai/@tudormorari/blogs/the-paper-nightmare. Aquí está descrita con nuestras palabras; no se reproduce su prompt.
 
 Secciones, en este orden:
 1. SCENE CONTEXT: duración, estilo, lugar y premisa en una frase, personajes y arco de tono.
@@ -14,5 +14,7 @@ Secciones, en este orden:
 10. STYLE: tipo de anime, línea, sombreado, smears, after-images, animación a dos (12 dibujos/s).
 11. QUALITY: 4K, caras, formas y ropa estables, manos y dirección de pantalla coherentes.
 12. POSITIVE CONSTRAINTS: asimetría y tercios, aspecto constante, daño acumulado, qué no puede pasar, cortes secos y final a negro.
+
+Ejemplo completo aplicado a una pieza real: produccion/yellow-string/README.md
 
 Constructor interactivo: https://doublen96.github.io/make-your-own-anime-studio/plantilla.html

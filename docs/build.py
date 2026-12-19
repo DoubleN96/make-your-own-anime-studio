@@ -80,10 +80,24 @@ def template():
     return [{"key": k.strip(), "desc": d} for k, d in rows]
 
 
+YS = ROOT / "produccion/yellow-string"
+FINAL = ["REF_nao", "K_PROLOGUE", "RACE_A", "RACE_B", "K_AFTERMATH", "K_DAWN"]  # orden del corte
+
+
+def production():
+    music = sections((YS / "README.md").read_text())["Música (prompts de IA)"]
+    cues = re.findall(r"^\d+\. \*\*(.+?)\*\* \((.+?)\): «(.+)»$", music, re.M)
+    return {
+        "prompts": [{"name": n, "text": (YS / f"prompts/final/{n}.txt").read_text().strip()} for n in FINAL],
+        "cues": [{"name": n, "time": t, "text": x} for n, t, x in cues],
+    }
+
+
 def main():
-    data = {"references": references(), "board": board(), "template": template()}
+    data = {"references": references(), "board": board(), "template": template(), "production": production()}
     assert len(data["board"]["shots"]) == 14, "esperaba 14 tipos de plano"
     assert data["board"]["palette"] and data["template"] and data["references"]
+    assert len(data["production"]["cues"]) == 5, "esperaba 5 cues de música"
     out = ROOT / "docs/assets/data.js"
     out.write_text("// Generado por docs/build.py. No editar a mano.\nwindow.STUDIO = "
                    + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")

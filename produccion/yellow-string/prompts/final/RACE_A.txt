@@ -1,0 +1,18 @@
+SCENE CONTEXT: 15 s, high-budget theatrical anime, bright golden hour daylight. The women's 100 m national final in a packed stadium. Nao, a lonely sprinter, is about to run the race she has trained for all her life. Tone: huge, tense, beautiful.
+CHARACTERS: NAO, 23, slim Japanese sprinter, large dark-brown eyes, straight black hair in a low short ponytail with loose strands on her forehead, small mole under her left eye, plain white crop top, navy briefs, blank white bib (no number), white spikes, a lemon-yellow ribbon tied on her left wrist; same face as the reference sheet. RIVALS: seven women sprinters in plain grey and blue kit, readable determined faces. CROWD: tens of thousands of spectators, waving, readable but no famous faces.
+LOCATION MAP: a vast stadium bowl, red 8-lane track, white lines, a lemon-yellow finish tape stretched across the far end of the straight, the low sun right behind it. Rule: everything points to the yellow tape.
+FIRST FRAME: helicopter-high wide of the full stadium bowl, the crowd a sea of colour and camera flashes, the tiny runners at the blocks on the left third, the yellow tape glowing at the right end of the straight, enormous gold sky.
+CAMERA AND FRAMING: wides that keep the scale, then readable close-ups of faces, hard cuts, one slow-motion ramp.
+SHOTS:
+0:00-0:03 aerial wide descending over the roaring crowd toward the starting line.
+0:03-0:05 medium shot along the line: the eight women settle into the blocks; Nao in lane 4, the rivals glance at her.
+0:05-0:07 close-up of Nao's eyes, sweat, the sun in her pupils; she touches the yellow ribbon on her wrist.
+0:07-0:09 the crowd falls silent; a starter's arm raised against the sky.
+0:09-0:11 SLOW MOTION: the gun fires, eight bodies explode out of the blocks, red grit and dust bursting into the sun.
+0:11-0:15 low tracking shot at full speed: Nao drives out of the start, already level with the leaders, the crowd erupting.
+PHYSICS: real sprint start mechanics, forward lean, powerful knee drive.
+LIGHTING: warm golden-hour key from the low sun, faces clearly lit with gold rim light, god rays through the stadium lights, anamorphic lens flare; never dark.
+AUDIO: crowd roar, sudden silence, heartbeat and breath, the gun crack, spikes on the track, roar returning.
+STYLE: modern high-budget TV anime, thin precise line art, soft gradients over cel shadows, rim light, smear frames, speed lines, animation on twos, hyper-detailed painterly sky.
+QUALITY: 1080p, stable faces and outfits, consistent left-to-right direction.
+POSITIVE CONSTRAINTS: lemon yellow only on the tape and her wrist ribbon; no text, no numbers, no logos, no scoreboards.

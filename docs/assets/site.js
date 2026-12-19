@@ -170,8 +170,17 @@
     update();
   }
 
+  // ---------- Caso Yellow String ----------
+  function renderProduction() {
+    const P = D.production;
+    $("#ys-prompts").innerHTML = P.prompts.map((p, i) => `<details class="card"><summary><b>${esc(p.name)}</b></summary>${copyBox(p.text, `ys${i}`)}</details>`).join("");
+    $("#ys-cues").innerHTML = P.cues.map((c, i) => `<article class="card"><h3>${esc(c.name)} <small>${esc(c.time)}</small></h3>${copyBox(c.text, `cue${i}`)}</article>`).join("");
+  }
+
   const page = document.body.dataset.page;
   if (page === "referencias") renderRefs($("#refs"));
   if (page === "tablero") renderBoard();
   if (page === "plantilla") renderBuilder();
+  if (page === "yellow-string") renderProduction();
+  if (page === "creditos") $("#c-sources").innerHTML = D.board.sources.map((l) => `<li>${md(l)}</li>`).join("");
 })();

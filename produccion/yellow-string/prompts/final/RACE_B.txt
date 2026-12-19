@@ -1,0 +1,18 @@
+SCENE CONTEXT: 15 s, high-budget theatrical anime, bright golden hour daylight. The second half of the women's 100 m national final. Nao pulls away from everyone, wins, and finds herself completely alone. Tone: epic, then a sudden emptiness.
+CHARACTERS: NAO, 23, slim Japanese sprinter, large dark-brown eyes, straight black hair in a low short ponytail with loose strands, small mole under her left eye, plain white crop top, navy briefs, blank white bib, white spikes, a lemon-yellow ribbon on her left wrist; same face as the reference sheet. RIVALS: women sprinters in grey and blue kit with readable straining faces. CROWD: tens of thousands of spectators.
+LOCATION MAP: packed stadium, red track, a lemon-yellow finish tape across the finish line with the low sun right behind it. Rule: the yellow tape is the finish line.
+FIRST FRAME: side tracking shot at full speed, Nao on the left third half a step ahead, two rivals behind her straining, the yellow tape small far ahead on the right.
+CAMERA AND FRAMING: aggressive tracking and whip pans, one slow-motion ramp at the finish, then a crane-up.
+SHOTS:
+0:00-0:03 side tracking at full speed, the rivals' faces straining as Nao edges ahead, speed lines, after-images.
+0:03-0:06 the camera whips around to the front: Nao running straight at the lens, eyes fixed on the yellow tape, the rivals dropping back behind her one by one.
+0:06-0:08 low angle: her stride, spikes striking, grit flying, the crowd a roaring blur.
+0:08-0:11 SLOW MOTION: her chest breaks the lemon-yellow tape, the tape snaps and flutters into the blazing sun, a white flash.
+0:11-0:13 the crowd erupts on their feet, confetti, camera flashes.
+0:13-0:15 crane up: Nao stands alone past the line in an empty lane, breathing hard, nobody runs to her, the broken yellow tape at her feet.
+PHYSICS: real sprint mechanics, upright at top speed, dip at the line; the tape stretches and snaps.
+LIGHTING: warm golden-hour, faces clearly lit with gold rim light, god rays, anamorphic lens flare; never dark.
+AUDIO: thunderous crowd, spikes and breath, a held hush in slow motion, the tape snapping, a massive roar, then wind.
+STYLE: modern high-budget TV anime, thin precise line art, soft gradients over cel shadows, rim light, smear frames, after-images, speed lines, animation on twos, hyper-detailed painterly sky.
+QUALITY: 1080p, stable faces and outfits, consistent left-to-right direction.
+POSITIVE CONSTRAINTS: lemon yellow only on the tape and her wrist ribbon; no text, no numbers, no logos, no scoreboards.

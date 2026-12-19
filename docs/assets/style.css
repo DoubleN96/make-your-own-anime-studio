@@ -326,3 +326,12 @@ textarea:focus { border-color: var(--gold); outline: none; box-shadow: 0 0 0 3px
 @media (max-width: 759px) { .ribbon { top: 27%; } }
 .meta p::first-letter, .note p::first-letter, .card > p::first-letter, .field small::first-letter { text-transform: uppercase; }
 .note p { color: var(--paper); }
+/* Caso Yellow String: prompts plegables y tablas */
+.card summary { cursor: pointer; }
+.card details .prompt, details.card .prompt { margin-top: 12px; }
+.card h3 small { font: .8rem var(--mono); color: var(--muted); }
+.tbl-wrap { overflow-x: auto; }
+.tbl { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.tbl th, .tbl td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.tbl th { color: var(--muted); font-weight: 500; }
+.lessons li { margin: 10px 0; color: var(--paper-dim); }

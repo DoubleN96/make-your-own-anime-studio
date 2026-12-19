@@ -1,0 +1,16 @@
+SCENE CONTEXT: 15 s, high-budget theatrical anime. The next grey dawn Nao returns to the stone path where a child once held the yellow ribbon for her. She ties it as a finish line and waits. No one comes. Tone: quiet, devastating, unresolved.
+CHARACTERS: NAO, 23 (same face as the reference sheet), plain charcoal jacket over her white athletics kit, black low ponytail, mole under left eye.
+LOCATION MAP: the same hillside seaside town at a sunless pearl-grey dawn, old stone path along the wall, one weathered wooden post, the bay silver and still, mist on the grass. Rule: the ribbon needs someone at the other end.
+FIRST FRAME: medium wide, Nao on the left third kneeling at the wooden post, tying the yellow ribbon, mist drifting, immense grey sky.
+CAMERA AND FRAMING: locked frames, slow push-ins, a final crane up.
+SHOTS:
+0:00-0:04 she ties one end of the yellow ribbon to the post and walks across the path holding the other end at a child's height, like the other child once did.
+0:04-0:08 close-up of her face looking down the empty path, waiting; nobody comes; mist drifts.
+0:08-0:11 her hand slowly opens and the ribbon falls slack into the wet grass, hanging from the single post.
+0:11-0:15 crane up and pull back: an immense pearl-grey sky over the silent bay, Nao tiny beside the post and the slack yellow ribbon, the only colour in the world.
+PHYSICS: the ribbon sags and drops; mist moves slowly.
+LIGHTING: soft sunless pearl-grey dawn, her face readable, faint silver rim.
+AUDIO: waves far away, one crow, the soft sound of the ribbon falling, then near silence.
+STYLE: modern high-budget anime, thin precise line art, soft gradients, hyper-detailed painterly sky and mist.
+QUALITY: stable face and outfit.
+POSITIVE CONSTRAINTS: lemon yellow only on the ribbon; no text, numbers or logos.

@@ -1,0 +1,15 @@
+SCENE CONTEXT: 15 s, high-budget theatrical anime, Shinkai-like summer beauty that makes loneliness hurt. Three moments of one girl's life, each ending with fewer people beside her. Tone: tender, then quietly lonely.
+CHARACTERS: NAO (same face as the reference sheet: large dark-brown eyes, straight black hair in a low short ponytail, loose strands, small mole under her left eye). At 8: white T-shirt, navy shorts, white sneakers. At 15: plain navy school tracksuit, a lemon-yellow ribbon on her left wrist. At 18: plain grey hoodie, yellow ribbon on wrist. THE OTHER CHILD: a small girl seen from behind, white sleeve, never shows her face. TEAMMATES: girls in navy tracksuits with readable faces.
+LOCATION MAP: a hillside seaside town: old stone path along a retaining wall above a calm bay, red-tiled roofs, green slopes; a small school track on the hill above the sea. Rule: the yellow ribbon is always a finish line, and who holds it tells the story.
+FIRST FRAME: bright summer afternoon, low side angle on the stone path, the yellow ribbon stretched across the right third held by the other child, little Nao running in from the left, towering white cumulus over a cobalt sea.
+CAMERA AND FRAMING: wides that keep the sky huge, tracking at running height, hard cuts.
+SHOTS:
+0:00-0:05 summer: 8-year-old Nao sprints along the stone path and runs laughing through the yellow ribbon held by the other child, the ribbon flutters around her, both children laugh.
+0:05-0:10 dusk on the school track, light rain: 15-year-old Nao finishes a sprint and looks up; her teammates pick up their bags and walk away one by one, chatting, without looking back; she stands alone, touching the yellow ribbon on her wrist.
+0:10-0:15 twilight years later: 18-year-old Nao sprints alone along the empty seaside road toward a yellow ribbon tied between two posts, runs through it, no one is there; the town lights glow far below; she stands breathing hard, alone.
+PHYSICS: real running; the ribbon flutters and drapes.
+LIGHTING: summer gold to rainy dusk to violet twilight, faces clearly lit, god rays, lens flare.
+AUDIO: cicadas and laughter; rain and fading footsteps; wind, a distant train, her breathing.
+STYLE: modern high-budget anime, thin precise line art, soft gradients over cel shadows, rim light, hyper-detailed painterly skies, animation on twos.
+QUALITY: stable faces, Nao recognisable at every age, consistent left-to-right direction.
+POSITIVE CONSTRAINTS: lemon yellow only on the ribbon; no text, numbers or logos.

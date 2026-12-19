@@ -24,6 +24,7 @@
     <a href="tablero.html">Tablero visual</a>
     <a href="plantilla.html">Plantilla</a>
     <a href="yellow-string.html" aria-current="page">Caso: Yellow String</a>
+    <a href="creditos.html">Créditos</a>
   </nav>
 </div></header>
 
@@ -53,16 +54,73 @@
       <li><h3>Una emoción de referencia</h3><p>El punto de partida fue <a href="referencias.html">100 Meters</a>: correr detrás de un objetivo y, al cumplirlo, quedarse sin nada. De ahí salió el arco: carrera, victoria, vacío.</p></li>
       <li><h3>Un look prestado sin copiar</h3><p>Cielos, contraluces y hora mágica del <a href="tablero.html">tablero visual</a>, traducidos a fragmentos de prompt que no nombran ninguna película.</p></li>
       <li><h3>Un motivo visual</h3><p>La cinta amarilla de meta hace de hilo entre planos, en la línea de la regla del tablero: un único acento saturado que guía la mirada.</p></li>
-      <li><h3>Prompts por secciones</h3><p>Cada plano se escribió con la <a href="plantilla.html">plantilla multiplano</a>: contexto, personaje fijo, primer fotograma, cámara, tramos de tiempo, luz, audio y restricciones.</p></li>
-      <li><h3>Generar, revisar, montar</h3><p>Los planos se generaron con modelos de vídeo dentro de Higgsfield, se revisaron y se montaron en un corte final de 74 s.</p></li>
+      <li><h3>Prompts por secciones</h3><p>Cada clip se escribió con la <a href="plantilla.html">plantilla multiplano</a>: contexto, personaje fijo, primer fotograma, cámara, tramos de tiempo, luz, audio y restricciones. Estructura inspirada en <a href="https://higgsfield.ai/@tudormorari/blogs/the-paper-nightmare" target="_blank" rel="noopener">un prompt publicado por Tudor Morari (@tudormorari) en Higgsfield</a>.</p></li>
+      <li><h3>Generar, revisar, montar</h3><p>Una hoja de personaje con Nano Banana 3 y cinco clips de 10–15 s con Kling 4.0 y Kling 4.5 Preview, generados dentro del proyecto del concurso, revisados y montados con ffmpeg en un corte de 74 s.</p></li>
     </ol>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">La historia</p><h2>Cada vez <em>menos</em> gente al lado.</h2></div><p class="lede">Del zorro de papel al salto de altura y, al final, a una velocista. Las tres versiones del guion están en el repositorio.</p></div>
+    <p>Nao corre toda la vida hacia una cinta amarilla. A los 8 años otra niña le sostiene el otro extremo; a los 15 sus compañeras se van una a una; a los 18 corre sola al anochecer. A los 23 gana la final nacional de 100 m y rompe la cinta contra el sol. Después el podio está vacío, el estadio se apaga y, en un amanecer gris, ata la cinta en el camino de siempre y espera. No viene nadie.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Montaje</p><h2>Orden de planos</h2></div><p class="lede">Siete cortes secos y un título sobre negro. La lista de cortes en JSON y el script de montaje están en el repo.</p></div>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>#</th><th>Clip</th><th>Tramo</th><th>Qué cuenta</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><code>K_PROLOGUE</code></td><td>0–15 s</td><td>8, 15 y 18 años: cada vez menos gente al lado</td></tr>
+        <tr><td>2</td><td><code>RACE_A</code></td><td>0,5–14,5 s</td><td>Estadio, tacos, disparo y salida</td></tr>
+        <tr><td>3</td><td><code>RACE_B</code></td><td>0–15 s</td><td>Se escapa, rompe la cinta, se queda sola</td></tr>
+        <tr><td>4–6</td><td><code>K_AFTERMATH</code></td><td>3 trozos</td><td>Podio vacío; de noche se quita la cinta</td></tr>
+        <tr><td>7</td><td><code>K_DAWN</code></td><td>0,5–14,5 s</td><td>Amanecer gris, nadie al otro lado</td></tr>
+        <tr><td>T</td><td>Título</td><td>4 s</td><td>«YELLOW STRING» sobre negro, una línea amarilla floja</td></tr>
+      </tbody>
+    </table></div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Prompts</p><h2>Los seis del corte final</h2></div><p class="lede">Hoja de personaje y cinco clips, en orden. Ábrelos y cópialos tal cual.</p></div>
+    <div class="cards" id="ys-prompts"><noscript>Activa JavaScript o léelos en produccion/yellow-string/prompts/final.</noscript></div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Sonido</p><h2>Cinco cues de <em>música</em></h2></div><p class="lede">Música original generada con IA: piano y cuerdas, y una banda de rock que solo entra en la carrera para que su ausencia duela. Los efectos son los nativos de los modelos de vídeo.</p></div>
+    <div class="cards" id="ys-cues"></div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Presupuesto</p><h2>Créditos por cada 5 s</h2></div><p class="lede">Precios vistos en Higgsfield el 19/12/2026. Cambian a menudo: compruébalos antes de generar.</p></div>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>Modelo</th><th>720p</th><th>1080p</th></tr></thead>
+      <tbody>
+        <tr><td>Seedance 2.5</td><td>35</td><td>80</td></tr>
+        <tr><td>Seedance 2.0</td><td>~22</td><td>~60</td></tr>
+        <tr><td>Happy Wan</td><td>10</td><td>20</td></tr>
+        <tr><td>Higgsfield Genjutsu</td><td>35</td><td>60</td></tr>
+        <tr><td>Higgsfield Genjutsu Lite</td><td>10</td><td>20</td></tr>
+        <tr><td>Kling 4.0</td><td>12,5</td><td>18,75</td></tr>
+        <tr><td>Kling 4.0 Flash</td><td>7,5</td><td>—</td></tr>
+        <tr><td>Kling 3.0</td><td>~6</td><td>~7</td></tr>
+      </tbody>
+    </table></div>
+    <p>Lo que costó de verdad: unos 900 créditos se fueron en Seedance (240 por clip de 15 s a 1080p) antes de pasar a Kling.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Lecciones</p><h2>Lo que <em>no</em> sabíamos</h2></div></div>
+    <ul class="lessons">
+      <li><strong>La prueba gratuita no genera dentro de un Contest Project.</strong> Hace falta un plan de pago para generar en el proyecto del concurso.</li>
+      <li><strong>Calcula el coste antes de cada generación cara.</strong> A 1080p, cuatro intentos de 15 s con Seedance se comen un plan de 1.000 créditos.</li>
+      <li><strong>El MCP de Higgsfield no apunta a un proyecto</strong>, así que lo que genera no cuenta para el concurso.</li>
+      <li><strong>Clips de 10–15 s con varios planos dentro</strong> rinden más que muchos clips de 5 s: menos cortes que casar y un personaje más estable.</li>
+      <li><strong>Hoja de personaje primero</strong> y como referencia en cada clip. Sin ella la cara cambia de plano a plano.</li>
+      <li><strong>Las reglas mandan en el montaje:</strong> 45–90 s, algo amarillo visible, la marca de agua oficial sin tocar y nada encima de la película salvo lo exigido.</li>
+    </ul>
+    <p><a class="btn" href="https://github.com/DoubleN96/make-your-own-anime-studio/tree/main/produccion/yellow-string" target="_blank" rel="noopener">Todo el material en GitHub ↗</a></p>
   </div></section>
 </main>
 
 <div class="strip" aria-hidden="true"></div>
 <footer class="foot"><div class="wrap">
   <p>Solo enlaces y análisis propio. Este sitio no aloja fotogramas, clips, guiones ni música con copyright; los tráileres se reproducen desde YouTube.</p>
-  <p>Código y textos en <a href="https://github.com/DoubleN96/make-your-own-anime-studio">GitHub</a> · Un producto de <a href="https://stratomai.com" target="_blank" rel="noopener">Stratoma AI</a></p>
+  <p>Código y textos en <a href="https://github.com/DoubleN96/make-your-own-anime-studio">GitHub</a> · <a href="creditos.html">Créditos y fuentes</a> · Un producto de <a href="https://stratomai.com" target="_blank" rel="noopener">Stratoma AI</a></p>
 </div></footer>
+<script src="assets/data.js" defer></script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

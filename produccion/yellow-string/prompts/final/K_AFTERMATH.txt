@@ -1,0 +1,14 @@
+SCENE CONTEXT: 10 s, high-budget theatrical anime. After winning the national final, Nao discovers that at the top there is nobody beside her. Tone: grand emptiness.
+CHARACTERS: NAO, 23 (same face as the reference sheet: large dark-brown eyes, black low ponytail, mole under left eye), plain white crop top, navy briefs, blank white bib, a lemon-yellow ribbon on her left wrist.
+LOCATION MAP: the same huge stadium; a plain white three-step podium on the infield. Rule: the higher she stands, the emptier it gets.
+FIRST FRAME: low wide angle at dusk, Nao alone on the top step on the left third, the empty second and third steps on the right, the stands already emptying, golden hour dying into violet.
+CAMERA AND FRAMING: locked wides, slow pull-backs, huge negative space.
+SHOTS:
+0:00-0:05 Nao stands alone on the highest step, holding nothing; the crowd streams out of the stands, the roar drains away, a single confetti falls past her face; she looks at the empty steps beside her.
+0:05-0:10 hard cut to night: the empty dark stadium under a pale moon and stars, floodlights off; Nao sits alone on the edge of the podium, slips the yellow ribbon off her wrist and looks at it in her open palm for a long time.
+PHYSICS: confetti drifts slowly; hair moves in faint wind.
+LIGHTING: dying golden hour to cold moonlight, her face readable in both.
+AUDIO: crowd roar fading to nothing; then total silence and faint night wind.
+STYLE: modern high-budget anime, thin precise line art, soft gradients, hyper-detailed painterly sky, Shinkai-like twilight and stars.
+QUALITY: stable face and outfit.
+POSITIVE CONSTRAINTS: lemon yellow only on the ribbon; no text, numbers or logos.

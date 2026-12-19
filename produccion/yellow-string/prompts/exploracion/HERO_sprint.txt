@@ -1,0 +1,15 @@
+SCENE CONTEXT: 15 seconds, multi-shot epic sakuga sequence, high-budget theatrical anime. The national 100 m final at golden hour, the race of her life. Nao (from the reference sheet, adult version) runs and leaves everyone behind.
+CHARACTER: Nao, 23, slim long-limbed Japanese woman sprinter, straight black hair in a low short ponytail with loose strands, small mole under left eye, plain white athletics crop top, navy briefs, blank white bib with no number or text, plain white spikes, a short lemon-yellow ribbon tied on her left wrist. Identical in every shot.
+LOCATION: red stadium track, white lane lines, starting blocks, enormous gold-and-violet sky with towering cumulus, the low sun right at the end of the straight, a lemon-yellow finish tape stretched across the finish line, stands a soft gold blur. Rivals are faceless grey silhouettes in neighbouring lanes.
+SHOTS (hard cuts between shots):
+0:00-0:02 extreme low angle at track level: her fingers on the white line, feet in the blocks, total stillness, breath visible, sweat glint, the yellow finish tape tiny and far away in the sun.
+0:02-0:04 the start: explosive drive out of the blocks, red track grit and dust burst toward camera, smear frames on arms and legs, speed lines.
+0:04-0:10 mid-race stretched: fast side tracking shot left to right at full speed, rivals as grey silhouettes falling behind one by one, after-images of her limbs, ponytail and loose strands streaming, camera shake, sun flare pulsing, she pulls completely alone.
+0:10-0:12 low frontal angle: she leans and breaks the lemon-yellow finish tape, the tape snaps and flutters into the sun, white impact flash.
+0:12-0:13 held impact frame: flat graphic color field, her black silhouette chest-first through a single bright yellow line, white sun.
+0:13-0:15 wide: she slows past the line, the yellow tape drifting behind her, white and pale-gold confetti bursts, the crowd erupts, but she stands alone in an empty lane.
+PHYSICS: real sprint mechanics, powerful knee drive, forward lean out of the blocks, upright by mid-race, dip at the line; the tape stretches and snaps.
+LIGHTING: extreme contrast, blazing backlight from the low sun at the end of the straight, gold rim light on hair and skin, long shadows toward camera, volumetric god rays, hexagonal lens flare, bloom.
+STYLE: modern high-budget theatrical anime, thin precise line art, soft gradients over cel shadows, rim light, smear frames, after-images, speed lines, character animation on twos, strong camera energy, hyper-detailed painterly sky.
+QUALITY: 1080p, stable face and outfit across shots, consistent left-to-right screen direction, no extra limbs.
+POSITIVE CONSTRAINTS: asymmetric thirds; lemon yellow only on the finish tape and her wrist ribbon; no text, no numbers, no logos, no scoreboards, no real people; hard cuts only.
