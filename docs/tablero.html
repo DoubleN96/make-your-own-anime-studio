@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablero visual · Anime Studio</title>
+<meta name="description" content="El look Shinkai en 14 tipos de plano: composición, paleta en hex, luz y fragmentos de prompt para copiar.">
+<meta name="theme-color" content="#07080f">
+<meta property="og:title" content="Tablero visual · Anime Studio">
+<meta property="og:description" content="El look Shinkai en 14 tipos de plano: composición, paleta en hex, luz y fragmentos de prompt para copiar.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="tablero">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">Make Your Own <em>Anime</em> Studio</a>
+  <nav class="nav" aria-label="Secciones">
+    <a href="index.html">Inicio</a>
+    <a href="referencias.html">Referencias</a>
+    <a href="tablero.html" aria-current="page">Tablero visual</a>
+    <a href="plantilla.html">Plantilla</a>
+    <a href="yellow-string.html">Caso: Yellow String</a>
+  </nav>
+</div></header>
+
+<main id="main">
+  <section class="sky"><div class="contrail" aria-hidden="true"></div><div class="wrap">
+    <p class="kicker">Bobina 2 · Tablero visual</p>
+    <h1>El <em>cielo</em> es<br>el protagonista.</h1>
+    <p class="lede">Your Name (Makoto Shinkai, CoMix Wave Films, 2016) desmontado en 14 tipos de plano. Cada uno con su paleta, su luz y un fragmento de prompt que no nombra la película.</p>
+  </div></section>
+  <div class="strip" aria-hidden="true"></div>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Antes de empezar</p><h2>Notas de rodaje</h2></div><div class="lede" id="board-intro"></div></div>
+    <p class="kicker">14 tipos de plano · pulsa un color para copiar su hex</p>
+    <div class="shots" id="shots"><noscript>Activa JavaScript para ver el tablero, o léelo en referencias/your_name_visual.md.</noscript></div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Bloque de estilo</p><h2>El «look <em>Shinkai</em>»</h2></div><p class="lede">Para pegar en las secciones STYLE y LIGHTING de la plantilla. También se inserta con un botón en el constructor.</p></div>
+    <div id="look"></div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Paleta</p><h2>Veintiocho colores</h2></div><p class="lede">Hex aproximados y nuestros, muestreados a ojo para el estilo, no sacados de fotogramas.</p></div>
+    <div class="palette" id="palette"></div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <details class="sources"><summary>Fuentes para mirar (no para copiar)</summary><ul id="sources"></ul></details>
+  </div></section>
+</main>
+
+<div class="strip" aria-hidden="true"></div>
+<footer class="foot"><div class="wrap">
+  <p>Solo enlaces y análisis propio. Este sitio no aloja fotogramas, clips, guiones ni música con copyright; los tráileres se reproducen desde YouTube.</p>
+  <p>Código y textos en <a href="https://github.com/DoubleN96/make-your-own-anime-studio">GitHub</a> · Un producto de <a href="https://stratomai.com" target="_blank" rel="noopener">Stratoma AI</a></p>
+</div></footer>
+<script src="assets/data.js" defer></script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

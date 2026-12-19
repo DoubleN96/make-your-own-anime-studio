@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plantilla de prompt · Anime Studio</title>
+<meta name="description" content="Constructor de prompts multiplano para vídeo con IA: rellena doce secciones y copia el prompt montado.">
+<meta name="theme-color" content="#07080f">
+<meta property="og:title" content="Plantilla de prompt · Anime Studio">
+<meta property="og:description" content="Constructor de prompts multiplano para vídeo con IA: rellena doce secciones y copia el prompt montado.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="plantilla">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">Make Your Own <em>Anime</em> Studio</a>
+  <nav class="nav" aria-label="Secciones">
+    <a href="index.html">Inicio</a>
+    <a href="referencias.html">Referencias</a>
+    <a href="tablero.html">Tablero visual</a>
+    <a href="plantilla.html" aria-current="page">Plantilla</a>
+    <a href="yellow-string.html">Caso: Yellow String</a>
+  </nav>
+</div></header>
+
+<main id="main">
+  <section class="sky"><div class="contrail" aria-hidden="true"></div><div class="wrap">
+    <p class="kicker">Bobina 3 · Plantilla de prompt</p>
+    <h1>Doce secciones,<br>un <em>plano</em> limpio.</h1>
+    <p class="lede">La estructura que usamos para prompts de vídeo de 15 a 75 s con varios planos. Rellena lo que necesites; las secciones vacías no salen. Se guarda en tu navegador.</p>
+  </div></section>
+  <div class="strip" aria-hidden="true"></div>
+  <section class="section"><div class="wrap builder">
+    <div id="fields"><noscript>Activa JavaScript para usar el constructor, o consulta plantillas/README.md.</noscript></div>
+    <div class="out">
+      <div class="bar"><span id="count"></span><button class="btn" type="button" id="reset">Vaciar</button></div>
+      <div class="prompt"><pre id="assembled" aria-live="polite"></pre><button class="copy" type="button" data-copy="assembled">Copiar prompt</button></div>
+    </div>
+  </div></section>
+</main>
+
+<div class="strip" aria-hidden="true"></div>
+<footer class="foot"><div class="wrap">
+  <p>Solo enlaces y análisis propio. Este sitio no aloja fotogramas, clips, guiones ni música con copyright; los tráileres se reproducen desde YouTube.</p>
+  <p>Código y textos en <a href="https://github.com/DoubleN96/make-your-own-anime-studio">GitHub</a> · Un producto de <a href="https://stratomai.com" target="_blank" rel="noopener">Stratoma AI</a></p>
+</div></footer>
+<script src="assets/data.js" defer></script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
