@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doublen96.github.io/make-your-own-anime-studio/sitemap.xml

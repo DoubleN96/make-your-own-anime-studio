@@ -5,7 +5,7 @@
   --ink-3: #171a30;
   --paper: #f3ede2;
   --paper-dim: #b8b3c9;
-  --muted: #7d7a96;
+  --muted: #908dab;
   --line: rgba(243, 237, 226, .12);
   --zenith: #2b2a6b;
   --violet: #7b4fa8;
@@ -125,6 +125,14 @@ p { text-wrap: pretty; }
 }
 .contrail::after { content: ""; position: absolute; right: 0; top: -2px; width: 6px; height: 6px; border-radius: 50%; background: #fff; box-shadow: 0 0 12px #fff; }
 @keyframes trail { from { transform: rotate(-14deg) scaleX(0); } }
+
+/* ---------- hero CTA ---------- */
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: clamp(22px, 4vw, 34px); }
+.cta a { text-decoration: none; border-radius: 999px; font: 600 .82rem/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; padding: 14px 22px; transition: transform .2s var(--ease), background .2s, color .2s, border-color .2s; }
+.cta-primary { background: var(--gold); color: var(--ink); }
+.cta-primary:hover { transform: translateY(-2px); color: var(--ink); background: #fff; }
+.cta-ghost { border: 1px solid rgba(255, 255, 255, .5); color: #fff; }
+.cta-ghost:hover { transform: translateY(-2px); color: #fff; border-color: #fff; background: rgba(255, 255, 255, .1); }
 
 /* ---------- sections ---------- */
 .section { padding: clamp(56px, 9vw, 120px) 0; }

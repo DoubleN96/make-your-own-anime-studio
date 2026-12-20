@@ -26,4 +26,3 @@ Regla: enlazar y analizar con nuestras palabras. Nunca subir guiones, clips ni m
 
 ## Banda sonora
 - **Your Name (álbum de RADWIMPS):** https://en.wikipedia.org/wiki/Your_Name_(album). Referencia de paleta emocional: piano y cuerdas en los momentos íntimos, himnos de banda en los clímax, y canciones que caen justo en los puntos clave de la historia. Solo como referencia; la música de nuestros vídeos es nuestra, hecha con IA.
-- **100 Meters en Filmaffinity:** https://www.filmaffinity.com/es/film307521.html
