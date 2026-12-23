@@ -192,15 +192,33 @@
   }
 
   // ---------- Flujo ----------
+  // Bloques de markdown que usa FLUJO.md: párrafos, listas, tablas y código.
+  const blocks = (src) => src.trim().split(/\n{2,}/).map((b) => {
+    if (b.startsWith("```")) return copyBox(b.replace(/^```\n?|\n?```$/g, ""), `code${blocks.n = (blocks.n || 0) + 1}`);
+    const lines = b.split("\n");
+    if (b.startsWith("|")) {
+      const [head, , ...rows] = lines.map((l) => l.slice(1, -1).split("|").map((c) => c.trim()));
+      return `<div class="tbl-wrap"><table class="tbl${head.length === 3 ? " tbl--stack" : ""}"><thead><tr>${head.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${
+        rows.map((r) => `<tr>${r.map((c, i) => `<td data-label="${esc(head[i])}">${md(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    }
+    const li = lines.filter((l) => l.startsWith("- "));
+    const p = lines.filter((l) => !l.startsWith("- ")).join(" ");
+    return (p ? `<p>${md(p)}</p>` : "") + (li.length ? `<ul class="lessons">${li.map((l) => `<li>${md(l.slice(2))}</li>`).join("")}</ul>` : "");
+  }).join("");
+
   function renderFlow() {
-    const F = D.flow, list = (items) => items.map((l) => `<li>${md(l)}</li>`).join("");
+    const F = D.flow, kickers = ["Presupuesto", "Continuidad", "Sonido", "Formatos", "Arreglos"];
     $("#steps").innerHTML = F.steps.map((s) => `<li><h3>${esc(s.title)}</h3><div>${s.body.map((l) => `<p${l.startsWith("**Puerta") ? ' class="gate"' : ""}>${md(l)}</p>`).join("")}</div></li>`).join("");
-    $("#cost-title").textContent = F.cost.title;
-    $("#cost-note").innerHTML = md(F.cost.note);
-    $("#cost").innerHTML = `<thead><tr>${F.cost.head.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${F.cost.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody>`;
-    $("#variants").innerHTML = list(F.variants);
-    $("#fix-note").innerHTML = md(F.fixes.note);
-    $("#fixes").innerHTML = list(F.fixes.items);
+    $("#annexes").innerHTML = F.sections.map((s, i) => {
+      const [top, ...subs] = s.body.split(/^### /m), [, note, rest = ""] = top.match(/^(.*)\n*([^]*)$/);
+      const part = (x) => { const [, h, body] = x.match(/^(.*)\n([^]*)$/); return `<h3>${esc(h)}</h3>${blocks(body)}`; };
+      const cards = subs.length && !subs[0].includes("\n|");
+      return `<section class="section" id="${kickers[i].toLowerCase()}"><div class="wrap">
+        <div class="section-head"><div><p class="kicker">${kickers[i]}</p><h2>${esc(s.title)}</h2></div><p class="lede">${md(note)}</p></div>
+        <div class="prose">${rest.trim() ? blocks(rest) : ""}</div>
+        ${cards ? `<div class="cards">${subs.map((x) => `<article class="card">${part(x)}</article>`).join("")}</div>` : subs.map((x) => `<div class="fix-group">${part(x)}</div>`).join("")}
+      </div></section>`;
+    }).join("");
   }
 
   // ---------- Biblioteca de prompts ----------

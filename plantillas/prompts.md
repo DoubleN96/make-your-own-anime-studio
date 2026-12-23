@@ -57,6 +57,16 @@ crane up and pull back: an immense pearl-grey sky over the silent bay, Nao tiny 
 one slow push-in from waist-up to face over four seconds, eye level, no pan and no tilt; the camera settles and holds still while [her expression changes from polite to certain].
 ```
 
+### Descubrir en la segunda mitad
+- **Sección:** SHOTS
+- **Cuándo:** esconder algo y enseñarlo tarde. Deja un segundo quieto al final.
+- **Estado:** Sin probar
+```
+0:00-0:03 the frame is filled by [the dark hull of a fishing boat], the camera sliding right along its peeling paint.
+0:03-0:06 the hull ends and [a flooded train station, every lamp still lit] opens up behind it.
+0:06-0:07 the camera rests; only the water moves.
+```
+
 ## Luz
 
 ### Hora dorada con cara legible
@@ -109,6 +119,30 @@ NAO, 23, slim Japanese sprinter, large dark-brown eyes, straight black hair in a
 state carried over from the previous clip: [left sleeve torn at the elbow, dried mud on the right cheek, hair wet]; these marks stay on the same side in every shot and never heal or move; [NAME] always faces screen right.
 ```
 
+### Vueltas y gestos
+- **Sección:** prompt de imagen, después de aprobar la cara
+- **Cuándo:** el personaje saldrá de espaldas o tendrá primeros planos.
+- **Estado:** Sin probar
+```
+Two-row reference sheet of the character in the attached image, identical face, hair and clothes in every drawing. Top row, full body at the same height: facing us, turned halfway, profile, from behind. Bottom row, head only: [holding back a laugh], [listening without believing it], [out of breath], [about to cry and refusing to]. Flat grey backdrop, even light, no writing anywhere.
+```
+
+### Relevo desde el último fotograma
+- **Sección:** SHOTS, con la imagen guardada como fotograma inicial
+- **Cuándo:** el clip continúa justo donde acabó el anterior.
+- **Estado:** Sin probar
+```
+Continue from the supplied image without redesigning anything in it. [NAME] is already mid-stride towards screen right at an even jog; she keeps that pace for two steps, slows, and rests [her left hand] on [the gate]. The camera keeps drifting right at the speed it already had and stops when she stops.
+```
+
+### Dos personajes sin confundirse
+- **Sección:** CHARACTERS
+- **Cuándo:** hay dos personas en el mismo plano.
+- **Estado:** Sin probar
+```
+SCREEN LEFT for the whole clip: [IRIA], tall, cropped white hair, long red raincoat. SCREEN RIGHT for the whole clip: [BRUNO], short and broad, black curls, mustard jumper. A table stands between them; neither crosses it or walks behind the other.
+```
+
 ## Acción
 
 ### Rotura a cámara lenta
@@ -127,6 +161,14 @@ SLOW MOTION: her chest breaks the lemon-yellow tape, the tape snaps and flutters
 0:00-0:02 anticipation: [the swordswoman] sinks onto her back foot, blade low, dust lifting around her heel.
 0:02-0:03 strike: one rising diagonal cut from lower left to upper right, a single smear frame, no other movement in frame.
 0:03-0:05 consequence: both fighters stand still, back to back; a beat later [the rival's lantern] splits in two and drops.
+```
+
+### De una pose a otra
+- **Sección:** SHOTS, con fotograma inicial y final
+- **Cuándo:** un gesto exacto entre dos dibujos ya aprobados.
+- **Estado:** Sin probar
+```
+From the first image to the last in one unbroken gesture: [she lifts the mask from her face with her right hand and lowers it to her chest]. Her elbow leads, the ribbon trails and settles last. Feet planted, background untouched, fixed camera.
 ```
 
 ## Diálogo
@@ -148,4 +190,31 @@ AUDIO: one voice only, close and dry; kettle ticking as it cools; no music under
 ```
 over-the-shoulder shot from behind [MARA], her face turned away and never visible while she talks; [TEO] listens in focus, mouth closed, his expression softening halfway through.
 AUDIO: no voices; room tone, rain on the window, a chair creaking once.
+```
+
+### Sonido con sitio
+- **Sección:** AUDIO
+- **Cuándo:** el modelo genera audio y quieres que se note el espacio.
+- **Estado:** Sin probar
+```
+AUDIO: steady drizzle on a tin roof overhead, constant from start to end. A bicycle bell passes far off, right to left. At 0:03, close and centred, [a match strikes]. Nobody speaks and there is no music.
+```
+
+## Transiciones y producto
+
+### Paso por detrás de un objeto
+- **Sección:** SHOTS, en dos clips
+- **Cuándo:** cambiar de lugar o de época sin corte visible. El cambio cae cuando el cuadro está tapado.
+- **Estado:** Sin probar
+```
+CLIP A, last second: the camera slides right until [a stone column] covers the whole frame in flat shadow.
+CLIP B, first second: the same flat shadow slides off to the left at the same speed, uncovering [the same courtyard forty years later, overgrown].
+```
+
+### Producto quieto con aire
+- **Sección:** SHOTS, con una foto real como referencia
+- **Cuándo:** último plano de un anuncio. El logotipo y la frase entran en el montaje.
+- **Estado:** Sin probar
+```
+[The enamel lantern] exactly as in the reference photo, same proportions, same three rivets, standing on [wet slate] in the left third. A strip of light crosses the enamel once, from base to handle, then everything is still for two seconds. The right two thirds stay empty and dark, every surface blank.
 ```

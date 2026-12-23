@@ -8,7 +8,7 @@ Estado: en construcción. Web: https://doublen96.github.io/make-your-own-anime-s
 - `HERRAMIENTAS.md`: 25 herramientas por fase, con lo que hay gratis y la licencia, comprobadas el 23/12/2026.
 - `REFERENCIAS.md`: bandeja de referencias (películas, directores, estudios, bandas sonoras) e ideas de producto.
 - `plantillas/`: plantilla de prompt multiplano por secciones y biblioteca de prompts propia (`prompts.md`).
-- `produccion/FLUJO.md`: del guion al acabado en diez pasos, con puertas de coste antes de generar.
+- `produccion/FLUJO.md`: del guion al acabado en diez pasos, con puertas de coste, continuidad entre clips, formatos y tabla de fallos.
 - `docs/`: web estática (GitHub Pages). `python3 docs/build.py` regenera `docs/assets/data.js` desde estos markdown.
 - `produccion/yellow-string/`: material completo de nuestro corto YELLOW STRING (guiones, prompts, música, orden de planos, costes y lecciones).
 - `referencias/`: tableros visuales (p. ej. el «look Shinkai») con análisis propio y enlaces.
@@ -28,6 +28,6 @@ Después pide, por ejemplo: «prepárame un tráiler de 30 s con este guion y di
 
 ## Créditos y reglas
 
-Créditos y fuentes: `docs/creditos.html`. La estructura de prompt por secciones está inspirada en un prompt publicado por Tudor Morari (@tudormorari) en Higgsfield: https://higgsfield.ai/@tudormorari/blogs/the-paper-nightmare. El mapa de herramientas y las variantes del flujo parten de los títulos visibles del kit de cine con IA de Dr. PC7 (@DRPC777): https://drpc7.flinger.app/toolkit. No reproducimos sus textos, prompts ni skills.
+Créditos y fuentes: `docs/creditos.html`. La estructura de prompt por secciones está inspirada en un prompt publicado por Tudor Morari (@tudormorari) en Higgsfield: https://higgsfield.ai/@tudormorari/blogs/the-paper-nightmare. El mapa de herramientas parte del directorio del kit de cine con IA de Dr. PC7 (@DRPC777): https://drpc7.flinger.app/toolkit. De él salen también ideas para la continuidad, los formatos y la tabla de fallos. No reproducimos sus textos, prompts ni skills.
 
 Reglas: solo enlaces y análisis propio; no se suben guiones, clips ni música con copyright.
