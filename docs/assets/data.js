@@ -73,6 +73,29 @@ window.STUDIO = {
      "notes": []
     }
    ]
+  },
+  {
+   "title": "Kits y recursos",
+   "items": [
+    {
+     "title": "The $0 AI Filmmaker Kit",
+     "body": "Dr. PC7 (@DRPC777). Directorio de 51 herramientas, 145 prompts, lecciones, flujos y skills para cine con IA. https://drpc7.flinger.app/toolkit https://x.com/DRPC777/status/2135315894037274697",
+     "notes": [
+      {
+       "label": "Por qué",
+       "text": "ordena el oficio completo, de la cámara a la entrega, y nos sirvió de lista de partida para el mapa de herramientas (HERRAMIENTAS.md) y las variantes del flujo (produccion/FLUJO.md)."
+      },
+      {
+       "label": "Qué analizar",
+       "text": "cómo separa cámara, transiciones, luz y acción, y cómo trata la continuidad de personaje como tema propio."
+      },
+      {
+       "label": "Acceso",
+       "text": "los títulos se ven sin registro; el contenido se abre siguiendo al autor en X. Solo hemos usado los títulos. No vimos ninguna licencia en la parte abierta, así que enlazamos y no copiamos nada."
+      }
+     ]
+    }
+   ]
   }
  ],
  "board": {
@@ -556,5 +579,691 @@ window.STUDIO = {
     "text": "Original tragic minimal anime cue. Begins as the triumphant chord's long tail bleeding out under a fading crowd, then 5 seconds of total silence; then sparse solo piano, one or two notes at a time with long silences between, the five-note theme from the opening played incomplete, its last note never arriving; a distant solo violin far away in a large reverberant space, holding a thin high note that slowly falls; no drums, no band, no choir, no swell; 50 BPM, very low dynamics, cold and spacious; ends on a single unresolved piano note left ringing and decaying into silence, wordless, no lyrics."
    }
   ]
- }
+ },
+ "tools": {
+  "intro": [
+   "25 herramientas para hacer un corto con IA, ordenadas por fase. Cada ficha se comprobó en su web oficial o en su repositorio el **23/12/2026**: para qué sirve, qué hay gratis y si deja usar el resultado con fines comerciales. No las hemos probado todas: solo decimos «usada» en las que pasaron por YELLOW STRING.",
+   "Los precios y límites cambian a menudo, así que mira el enlace antes de decidir. Esto es un resumen, no asesoría legal. En software libre (GPL, MIT, Apache), la licencia cubre el programa; los modelos y las voces que cargues llevan la suya.",
+   "Punto de partida: los títulos visibles del directorio de Dr. PC7 (@DRPC777), https://drpc7.flinger.app/toolkit. Trelby, Kling, Higgsfield y Suno los añadimos nosotros. La selección, la comprobación y los textos son nuestros."
+  ],
+  "unchecked": "Las otras 30 entradas del directorio de Dr. PC7 no están aquí porque no las hemos revisado. Eso no significa que sean malas. Pixabay (efectos de sonido) sí lo intentamos: su página de licencia rechazó la consulta automática.",
+  "groups": [
+   {
+    "title": "1. Guion y plano",
+    "items": [
+     {
+      "title": "Trelby",
+      "body": "Editor de guion con formato de cine. Importa y exporta Fountain, un formato de guion en texto plano que también sabe leer un agente. https://trelby.org/",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero. Software libre (GPL)."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "sí, lo que escribes es tuyo."
+       }
+      ]
+     },
+     {
+      "title": "Storyboarder",
+      "body": "Dibuja el tablero con monigotes, le pone tiempos y lo reproduce como animática. Abre guiones Fountain. https://wonderunit.com/storyboarder/",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero, según su web. La última versión publicada es de 2020: no esperes novedades."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "su web lo ofrece sin restricciones; el repositorio no trae un fichero de licencia estándar."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2. Imagen y personaje",
+    "items": [
+     {
+      "title": "Krita",
+      "body": "Pintar y corregir a mano: limpiar una hoja de personaje, tapar un dedo de más, preparar el primer fotograma. https://krita.org/en/about/license/",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero. GPL-3.0."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "sí, su web lo dice expresamente."
+       }
+      ]
+     },
+     {
+      "title": "InvokeAI",
+      "body": "Generar y retocar imágenes en tu propio ordenador, con lienzo y varias familias de modelos. https://github.com/invoke-ai/InvokeAI",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero (Apache 2.0). Necesita tarjeta gráfica: de 4 a 24 GB según el modelo."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "depende del modelo. Z-Image y Qwen Image son Apache 2.0; Ideogram 4 y Anima no permiten uso comercial."
+       }
+      ]
+     },
+     {
+      "title": "rembg",
+      "body": "Quitar el fondo de una imagen desde la terminal, para separar personaje y decorado. https://github.com/danielgatis/rembg",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero (MIT), en local."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "ojo con el modelo que trae por defecto: `bria-rmbg` exige un acuerdo de pago. Elige otro con `-m` y mira su licencia."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "3. Vídeo",
+    "items": [
+     {
+      "title": "Google Flow",
+      "body": "Vídeo desde texto o imagen, con montaje de escenas en el navegador. https://support.google.com/flow/answer/16526234",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "50 créditos al día, que no se acumulan. Dan para 5 clips de Veo 3.1 Lite a 720p (10 créditos cada uno, hasta 8 s) o unos 16 s de Omni Flash a 720p. Entre las 14:00 y las 17:00 UTC puede no dejarte generar vídeo sin suscripción."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "Google no reclama la propiedad del resultado y remite a sus condiciones. Todo lleva una marca SynthID invisible."
+       }
+      ]
+     },
+     {
+      "title": "Kling",
+      "body": "Vídeo con varios planos y movimiento fuerte. Usada en YELLOW STRING (4.0 y 4.5 Preview, dentro de Higgsfield). https://kling.ai/app/membership/membership-plan",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "plan Basic a 0 $, sin créditos mensuales ni 1080p. La tabla no aclara cuánto se puede generar."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "la tabla de planes lo incluye desde Standard, igual que quitar la marca de agua."
+       }
+      ]
+     },
+     {
+      "title": "Higgsfield",
+      "body": "Muchos modelos de vídeo e imagen con un solo saldo de créditos. Usada en YELLOW STRING. https://higgsfield.ai/pricing",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "«uso limitado», sin cifra. En nuestra prueba, los modelos de vídeo estaban bloqueados dentro del proyecto de un concurso."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "sus condiciones no lo restringen ni reclaman la propiedad del resultado."
+       }
+      ]
+     },
+     {
+      "title": "Runway",
+      "body": "Vídeo, imagen y audio, con modelos propios y de terceros. https://runway.com/pricing",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "125 créditos una sola vez. Gen-4.5 gasta 12 por segundo, así que equivalen a unos 10 s, si el plan gratuito te da acceso a ese modelo."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "sus condiciones no lo restringen. «Sin marca de agua» aparece desde el plan Standard."
+       }
+      ]
+     },
+     {
+      "title": "LTX-2.5",
+      "body": "Modelo de pesos abiertos que genera vídeo y audio a la vez, con varios planos por escena. https://ltx.io/model",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "pesos y código descargables; necesita una tarjeta gráfica potente. También hay API de pago."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "gratis para entidades con menos de 10 millones de dólares de ingresos al año; a partir de ahí, contrato."
+       }
+      ]
+     },
+     {
+      "title": "Wan2.2",
+      "body": "Modelo de vídeo abierto para generar en local sin gastar créditos. https://github.com/Wan-Video/Wan2.2",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero. El modelo de 5B hace 720p a 24 fps con 24 GB de memoria gráfica; los de 14B piden unos 80 GB en la configuración oficial."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "sí (Apache 2.0). No reclaman derechos sobre lo que generas."
+       }
+      ]
+     },
+     {
+      "title": "ComfyUI",
+      "body": "Conecta modelos de imagen y vídeo en un flujo repetible. Es la forma habitual de mover modelos abiertos en local. https://github.com/Comfy-Org/ComfyUI",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero en tu equipo (GPL-3.0). En su nube, 5 ejecuciones de prueba y después plan de pago."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "depende del modelo que cargues."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "4. Voz",
+    "items": [
+     {
+      "title": "ElevenLabs",
+      "body": "Voces, efectos y doblaje en muchos idiomas. https://elevenlabs.io/pricing",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "10.000 créditos al mes, unos 10 minutos de voz."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "no en el plan gratuito, lo dicen sus condiciones. La licencia comercial empieza en Starter (6 $/mes)."
+       }
+      ]
+     },
+     {
+      "title": "Piper",
+      "body": "Voz sintética en local, rápida y sin conexión. Buena para voces provisionales. https://github.com/OHF-Voice/piper1-gpl",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero (GPL-3.0)."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "depende de la voz. El proyecto publica una lista de las que solo usan datos con permiso comercial; incluye `es_ES-davefx-medium`."
+       }
+      ]
+     },
+     {
+      "title": "MuseTalk",
+      "body": "Ajusta los labios de una cara ya grabada a una pista de voz. https://github.com/TMElyralab/MuseTalk",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero (MIT), en local. Su prueba con 4 GB de memoria gráfica tarda unos 5 minutos por 8 s."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "el equipo lo permite, pero remite a los autores del conjunto de datos HDTF para aclarar los pesos. No hemos comprobado cómo se porta con caras de anime."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "5. Música y sonido",
+    "items": [
+     {
+      "title": "Suno",
+      "body": "Canciones y bases instrumentales a partir de texto. https://suno.com/pricing",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "50 créditos al día, sin descargas. Sirve para buscar el tono, no para montar."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "solo en planes de pago, desde Pro."
+       }
+      ]
+     },
+     {
+      "title": "Stable Audio 3",
+      "body": "Familia de modelos de música y efectos con pesos descargables. https://stability.ai/license",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "licencia Community, en local."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "sí por debajo de 1 millón de dólares de ingresos al año, con registro previo en Stability AI."
+       }
+      ]
+     },
+     {
+      "title": "Freesound",
+      "body": "Grabaciones de efectos y ambientes subidas por la comunidad. https://freesound.org/help/faq/",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "según el sonido. CC0, sí; CC BY, sí con crédito; CC BY-NC, no. Apunta autor y enlace al descargar."
+       }
+      ]
+     },
+     {
+      "title": "Mixkit",
+      "body": "Efectos y música de archivo listos para usar. https://mixkit.co/license/",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "los efectos, con su licencia Free."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "los efectos, sí, dentro de una obra mayor y nunca sueltos. La música lleva otra licencia: léela aparte."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "6. Montaje",
+    "items": [
+     {
+      "title": "DaVinci Resolve",
+      "body": "Montaje, color y sonido en un solo programa. https://www.blackmagicdesign.com/products/davinciresolve/studio",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "la versión normal, hasta Ultra HD y 60 fps. La versión Studio cuesta 295 $."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "su web no pone límite en lo que hemos leído; no hemos revisado el contrato completo."
+       }
+      ]
+     },
+     {
+      "title": "Kdenlive",
+      "body": "Editor libre de varias pistas, con color y subtítulos automáticos. https://kdenlive.org/",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero (GPL-3.0). Linux, Windows, macOS y BSD."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "sí, lo que montas es tuyo."
+       }
+      ]
+     },
+     {
+      "title": "FFmpeg",
+      "body": "Cortar, unir, mezclar y exportar con un comando. Usada en YELLOW STRING: el script de montaje está en `produccion/yellow-string/tools/`. https://www.ffmpeg.org/legal.html",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero (LGPL, o GPL según las partes que incluya)."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "sí para tus vídeos. Las obligaciones son para quien distribuye el programa."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "7. Acabado",
+    "items": [
+     {
+      "title": "Upscayl",
+      "body": "Ampliar imágenes en local: hojas de personaje, primeros fotogramas y carteles. https://upscayl.org/",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "la aplicación de escritorio (AGPL-3.0). Su versión en la nube va aparte."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "la licencia del programa no lo limita; mira la del modelo que elijas."
+       }
+      ]
+     },
+     {
+      "title": "Whisper",
+      "body": "Transcribe el audio y saca subtítulos. También sirve para comprobar que el diálogo generado dice lo que escribiste. https://github.com/openai/whisper",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero, en local. De 1 a 10 GB de memoria según el tamaño."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "sí. Código y pesos con licencia MIT."
+       }
+      ]
+     },
+     {
+      "title": "Aegisub",
+      "body": "Ajustar subtítulos al fotograma y darles estilo. https://aegisub.org/",
+      "notes": [
+       {
+        "label": "Gratis",
+        "text": "entero, código abierto de tipo BSD."
+       },
+       {
+        "label": "Uso comercial",
+        "text": "sí."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "flow": {
+  "steps": [
+   {
+    "title": "Una frase y un final",
+    "body": [
+     "Escribe la premisa en una frase y decide la última imagen. Elige un motivo visual que cambie de significado, como la cinta amarilla.",
+     "**Aprendido:** pasamos por tres historias (cometas, salto de altura, velocista). Cambiar de idea en papel es gratis; con clips hechos, no.",
+     "**Puerta:** alguien ajeno entiende la frase y te dice qué siente al final."
+    ]
+   },
+   {
+    "title": "Guion por tramos",
+    "body": [
+     "Reparte la duración en tramos de 10 a 15 s. Para cada uno apunta qué cambia, qué se oye y dónde hay silencio.",
+     "**Puerta:** cada tramo cambia algo. Si se puede quitar sin que se note, fuera."
+    ]
+   },
+   {
+    "title": "Hoja de personaje",
+    "body": [
+     "Una sola imagen con cara, cuerpo entero, ropa y edades. Copia después la misma descripción, palabra por palabra, en todos los prompts.",
+     "**Aprendido:** sin hoja, la cara cambia de plano a plano.",
+     "**Puerta:** cubres la ropa con la mano y sigues reconociendo al personaje."
+    ]
+   },
+   {
+    "title": "Animática",
+    "body": [
+     "Coloca dibujos o imágenes fijas sobre una música provisional, con la duración real. Un monigote vale.",
+     "**Puerta:** la historia se entiende sin explicar nada. Aquí se corrigen el ritmo y el orden, no en el paso 7."
+    ]
+   },
+   {
+    "title": "Presupuesto",
+    "body": [
+     "Cuenta segundos por precio por intentos. Nosotros calculamos con tres intentos por clip y guardamos aparte un 20 % para arreglos; es una regla nuestra, no un dato medido.",
+     "**Aprendido:** unos 900 créditos se fueron en Seedance, a 240 por clip de 15 s en 1080p, antes de cambiar a Kling.",
+     "**Puerta:** el total con tres intentos cabe en el saldo, y quien paga ha dicho que sí a esa cifra."
+    ]
+   },
+   {
+    "title": "Prueba barata",
+    "body": [
+     "Genera el clip más difícil, no el más bonito, en el modelo o la resolución más baratos. Lo que se prueba es la acción y la cara, no el detalle.",
+     "**Aprendido:** comprueba también que el plan y las reglas te dejan generar ahí. En el proyecto del concurso, la prueba gratuita tenía bloqueados los modelos de vídeo.",
+     "**Puerta:** la acción se lee en 720p. Si falla dos veces, cambia el prompt o parte el plano; no subas de modelo a ciegas."
+    ]
+   },
+   {
+    "title": "Generación final",
+    "body": [
+     "Clips de 10 a 15 s con varios planos dentro, escritos con la plantilla (`plantillas/README.md`) y con la hoja de personaje como referencia. Uno a uno: mira cada resultado antes de lanzar el siguiente.",
+     "**Aprendido:** los clips largos con planos dentro nos rindieron más que trece clips de 5 s: menos cortes que casar y un personaje más estable.",
+     "**Puerta:** tras cada clip, apunta lo gastado y lo que queda. Si pasas de la mitad del saldo sin la mitad de la pieza, para y replantea."
+    ]
+   },
+   {
+    "title": "Revisión entera",
+    "body": [
+     "Mira cada clip completo, sin saltar, primero con sonido y luego sin él. Apunta los segundos buenos.",
+     "**Aprendido:** `K_AFTERMATH` entró en tres trozos y se saltaron los segundos flojos. Recortar cuesta cero créditos.",
+     "**Puerta:** lista de cortes con entrada y salida de cada trozo."
+    ]
+   },
+   {
+    "title": "Montaje y sonido",
+    "body": [
+     "Corta en seco, mezcla el sonido de los clips con la música y respeta los silencios del guion. En nuestro caso, un script con FFmpeg y volumen final de −14 LUFS.",
+     "**Puerta:** funciona con los ojos cerrados y también sin sonido."
+    ]
+   },
+   {
+    "title": "Acabado y entrega",
+    "body": [
+     "Color parejo entre clips, título, subtítulos si hay diálogo y créditos. Repasa la licencia de cada voz, música y efecto (`HERRAMIENTAS.md`), y activa la etiqueta de contenido hecho con IA donde la plataforma la tenga.",
+     "**Aprendido:** en un concurso, las reglas mandan en el montaje: duración, marca de agua y qué puede ir encima de la imagen.",
+     "**Puerta:** visionado completo del archivo final, no del proyecto, en un móvil y con auriculares."
+    ]
+   }
+  ],
+  "cost": {
+   "title": "Cuánto cuesta una pieza de 75 s",
+   "note": "Créditos de Higgsfield para cinco clips de 15 s, con los precios por cada 5 s vistos en https://higgsfield.ai/pricing el 23/12/2026. Hay ofertas temporales que no contamos. Comprueba la duración máxima de cada modelo.",
+   "head": [
+    "Modelo",
+    "Un clip de 15 s",
+    "Cinco clips",
+    "Con tres intentos"
+   ],
+   "rows": [
+    [
+     "Wan 3.0, 480p",
+     "11,25",
+     "56,25",
+     "168,75"
+    ],
+    [
+     "Kling 4.0 Flash, 720p",
+     "22,5",
+     "112,5",
+     "337,5"
+    ],
+    [
+     "Happy Wan, 720p",
+     "30",
+     "150",
+     "450"
+    ],
+    [
+     "Kling 4.0, 720p",
+     "37,5",
+     "187,5",
+     "562,5"
+    ],
+    [
+     "Kling 4.0, 1080p",
+     "56,25",
+     "281,25",
+     "843,75"
+    ],
+    [
+     "Seedance 2.5, 1080p",
+     "240",
+     "1.200",
+     "3.600"
+    ]
+   ]
+  },
+  "variants": [
+   "**Corto de anime (60–90 s):** los diez pasos. Un personaje, un motivo visual y un final que cambie el significado del principio.",
+   "**Tráiler (30–45 s):** promesa, problema y pregunta sin responder. Primero la música, porque los cortes caen en ella; guarda el mejor plano para antes del título.",
+   "**Anuncio de producto (15–30 s):** un gesto que muestre para qué sirve, un detalle y el producto quieto. Usa fotos reales como referencia y pon el logotipo y el texto en el montaje, nunca en el prompt.",
+   "**Videoclip (lo que dure la canción):** marca antes los golpes y repite dos o tres decorados con cambios. Comprueba que tienes derechos sobre el tema.",
+   "**Vertical para redes (15–30 s):** la acción empieza en el primer fotograma, con el sujeto centrado y espacio libre abajo para los botones. Escribe el prompt ya en 9:16; recortar un 16:9 tira casi todo el encuadre."
+  ],
+  "fixes": {
+   "note": "Prueba en este orden, de más barato a más caro: recortar, tapar con otro plano, retocar un fotograma, repetir en baja resolución y, al final, repetir en alta.",
+   "items": [
+    "**La cara cambia:** vuelve a la hoja de personaje, copia la descripción exacta y acerca menos la cámara.",
+    "**La acción es confusa:** demasiadas cosas por tramo. Un verbo por plano y un destino claro.",
+    "**Los pies patinan:** describe el apoyo y el peso («planta el pie, el talón baja») o encuadra de rodilla para arriba.",
+    "**La cámara se pierde:** un solo movimiento por plano, con principio y final.",
+    "**El color salta entre clips:** repite la misma línea de luz en todos y termina de igualar en el montaje.",
+    "**Aparecen letras inventadas:** pide superficies lisas y añade los textos en el montaje."
+   ]
+  }
+ },
+ "library": [
+  {
+   "title": "Planos",
+   "items": [
+    {
+     "title": "Apertura con escala",
+     "section": "FIRST FRAME",
+     "when": "para presentar el lugar y decir quién es pequeño en él.",
+     "status": "Usado (`RACE_A`)",
+     "text": "helicopter-high wide of the full stadium bowl, the crowd a sea of colour and camera flashes, the tiny runners at the blocks on the left third, the yellow tape glowing at the right end of the straight, enormous gold sky."
+    },
+    {
+     "title": "Vacío alrededor",
+     "section": "FIRST FRAME",
+     "when": "después de un clímax, para que el espacio cuente la soledad.",
+     "status": "Usado (`K_AFTERMATH`)",
+     "text": "low wide angle at dusk, Nao alone on the top step on the left third, the empty second and third steps on the right, the stands already emptying, golden hour dying into violet."
+    },
+    {
+     "title": "Detalle que decide",
+     "section": "SHOTS",
+     "when": "un objeto pequeño cambia la escena.",
+     "status": "Sin probar",
+     "text": "0:04-0:07 tight insert of [a hand closing around a brass key], fingertips whitening, everything behind melted into soft shapes; the movement stops completely for the last half second."
+    }
+   ]
+  },
+  {
+   "title": "Movimiento de cámara",
+   "items": [
+    {
+     "title": "Seguimiento lateral a la carrera",
+     "section": "SHOTS",
+     "when": "mostrar ventaja y esfuerzo entre dos personajes.",
+     "status": "Usado (`RACE_B`)",
+     "text": "side tracking at full speed, the rivals' faces straining as Nao edges ahead, speed lines, after-images."
+    },
+    {
+     "title": "Grúa de despedida",
+     "section": "SHOTS",
+     "when": "cerrar la pieza dejando al personaje pequeño.",
+     "status": "Usado (`K_DAWN`)",
+     "text": "crane up and pull back: an immense pearl-grey sky over the silent bay, Nao tiny beside the post and the slack yellow ribbon, the only colour in the world."
+    },
+    {
+     "title": "Acercamiento que se detiene",
+     "section": "CAMERA AND FRAMING",
+     "when": "el personaje entiende algo.",
+     "status": "Sin probar",
+     "text": "one slow push-in from waist-up to face over four seconds, eye level, no pan and no tilt; the camera settles and holds still while [her expression changes from polite to certain]."
+    }
+   ]
+  },
+  {
+   "title": "Luz",
+   "items": [
+    {
+     "title": "Hora dorada con cara legible",
+     "section": "LIGHTING",
+     "when": "contraluz épico sin perder los ojos.",
+     "status": "Usado (`RACE_A`)",
+     "text": "warm golden-hour key from the low sun, faces clearly lit with gold rim light, god rays through the stadium lights, anamorphic lens flare; never dark."
+    },
+    {
+     "title": "Amanecer sin sol",
+     "section": "LIGHTING",
+     "when": "calma, duelo o final abierto.",
+     "status": "Usado (`K_DAWN`)",
+     "text": "soft sunless pearl-grey dawn, her face readable, faint silver rim."
+    },
+    {
+     "title": "Una sola lámpara",
+     "section": "LIGHTING",
+     "when": "interior íntimo o confesión.",
+     "status": "Sin probar",
+     "text": "a single paper lamp at table height is the only source: warm light on the lower half of both faces, shadows climbing the wall behind them, a cool blue window far in the background; this light stays the same in every shot."
+    }
+   ]
+  },
+  {
+   "title": "Continuidad de personaje",
+   "items": [
+    {
+     "title": "Hoja de personaje en tres edades",
+     "section": "prompt de imagen, antes de cualquier vídeo",
+     "when": "siempre lo primero. Con una sola edad, pide frente, perfil y espalda.",
+     "status": "Usado (`REF_nao`), aquí con huecos para tu personaje",
+     "text": "Anime character model sheet, single image, plain warm off-white background, clean thin linework, two-tone cel shading with soft gradients. [NAME], original character, shown at three ages side by side, all clearly the same person: LEFT age [8] ([outfit]), CENTER age [15] ([outfit]), RIGHT age [23] ([outfit]). Each full body front view plus a small face close-up: [build], [eye colour and shape], [hair colour, cut and how it falls], [one small permanent mark and which side it is on], [resting expression]. [Accent colour] only on [one object]. No text, no letters, no labels, no logos."
+    },
+    {
+     "title": "Ancla de identidad",
+     "section": "CHARACTERS",
+     "when": "se pega igual en todos los clips, con la hoja como referencia.",
+     "status": "Usado (`RACE_B`)",
+     "text": "NAO, 23, slim Japanese sprinter, large dark-brown eyes, straight black hair in a low short ponytail with loose strands, small mole under her left eye, plain white crop top, navy briefs, blank white bib, white spikes, a lemon-yellow ribbon on her left wrist; same face as the reference sheet."
+    },
+    {
+     "title": "Daño que se conserva",
+     "section": "POSITIVE CONSTRAINTS",
+     "when": "heridas, barro o ropa rota que deben seguir en el clip siguiente.",
+     "status": "Sin probar",
+     "text": "state carried over from the previous clip: [left sleeve torn at the elbow, dried mud on the right cheek, hair wet]; these marks stay on the same side in every shot and never heal or move; [NAME] always faces screen right."
+    }
+   ]
+  },
+  {
+   "title": "Acción",
+   "items": [
+    {
+     "title": "Rotura a cámara lenta",
+     "section": "SHOTS",
+     "when": "el golpe principal de la pieza. Solo uno.",
+     "status": "Usado (`RACE_B`)",
+     "text": "SLOW MOTION: her chest breaks the lemon-yellow tape, the tape snaps and flutters into the blazing sun, a white flash."
+    },
+    {
+     "title": "Golpe en tres tiempos",
+     "section": "SHOTS",
+     "when": "una pelea o un salto que tiene que leerse a la primera.",
+     "status": "Sin probar",
+     "text": "0:00-0:02 anticipation: [the swordswoman] sinks onto her back foot, blade low, dust lifting around her heel.\n0:02-0:03 strike: one rising diagonal cut from lower left to upper right, a single smear frame, no other movement in frame.\n0:03-0:05 consequence: both fighters stand still, back to back; a beat later [the rival's lantern] splits in two and drops."
+    }
+   ]
+  },
+  {
+   "title": "Diálogo",
+   "items": [
+    {
+     "title": "Una frase y una reacción",
+     "section": "SHOTS y AUDIO",
+     "when": "el modelo genera voz. Frases de menos de diez palabras y un solo hablante por plano.",
+     "status": "Sin probar",
+     "text": "0:00-0:04 medium close-up of [MARA], still, she speaks quietly in [Spanish]: \"[No he venido a despedirme.]\" Her mouth moves only during the line.\n0:04-0:07 cut to [TEO], silent, mouth closed; he looks down at the two cups, then slides one towards her.\nAUDIO: one voice only, close and dry; kettle ticking as it cools; no music under the line."
+    },
+    {
+     "title": "Voz añadida en el montaje",
+     "section": "SHOTS y AUDIO",
+     "when": "quieres elegir la voz después. La boca no se ve, así que no hay labios que casar.",
+     "status": "Sin probar",
+     "text": "over-the-shoulder shot from behind [MARA], her face turned away and never visible while she talks; [TEO] listens in focus, mouth closed, his expression softening halfway through.\nAUDIO: no voices; room tone, rain on the window, a chair creaking once."
+    }
+   ]
+  }
+ ]
 };

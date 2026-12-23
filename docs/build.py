@@ -8,7 +8,9 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+YS = ROOT / "produccion/yellow-string"
 HEX = re.compile(r"`(#[0-9A-Fa-f]{6})`")
+BANNED = re.compile(r"shinkai|ghibli|miyazaki|ufotable|pixar|disney|tarantino|nolan|your name|in the style of", re.I)
 
 
 def sections(text, level="## "):
@@ -37,8 +39,46 @@ def ref_items(body):
 
 def references():
     secs = sections((ROOT / "REFERENCIAS.md").read_text())
-    keep = ["Películas / anime", "Directores y estudios", "Banda sonora"]
+    keep = ["Películas / anime", "Directores y estudios", "Banda sonora", "Kits y recursos"]
     return [{"title": k, "items": ref_items(secs[k])} for k in keep if k in secs]
+
+
+def tools():
+    text = (ROOT / "HERRAMIENTAS.md").read_text()
+    intro = [l for l in text.partition("\n## ")[0].splitlines()[1:] if l.strip()]
+    secs = sections(text)
+    return {"intro": intro, "unchecked": secs.pop("Sin comprobar"),
+            "groups": [{"title": k, "items": ref_items(v)} for k, v in secs.items()]}
+
+
+def flow():
+    secs = sections((ROOT / "produccion/FLUJO.md").read_text())
+    cost = next(k for k in secs if k.startswith("Cuánto cuesta"))
+    rows = [[c.strip() for c in r.split("|")] for r in re.findall(r"^\|(.+)\|$", secs[cost], re.M)]
+    lines = lambda k: [l for l in secs[k].splitlines() if l.strip()]
+    return {
+        "steps": [{"title": k.split(". ", 1)[1], "body": [l for l in v.splitlines() if l.strip()]}
+                  for k, v in sections(secs["Pasos"], "### ").items()],
+        "cost": {"title": cost, "note": secs[cost].partition("\n")[0], "head": rows[0], "rows": rows[2:]},
+        "variants": [l[2:] for l in lines("Variantes por formato")],
+        "fixes": {"note": lines("Si algo falla")[0], "items": [l[2:] for l in lines("Si algo falla")[1:]]},
+    }
+
+
+def library():
+    """Biblioteca de prompts. Los marcados «Usado (`X`)» deben salir tal cual de prompts/final/X.txt."""
+    groups = []
+    for group, body in sections((ROOT / "plantillas/prompts.md").read_text()).items():
+        items = []
+        for title, b in sections(body, "### ").items():
+            f = dict(re.findall(r"^- \*\*(.+?):\*\* (.+)$", b, re.M))
+            text = re.search(r"```\n(.*?)```", b, re.S)[1].strip()
+            used = re.match(r"Usado \(`(\w+)`\)$", f["Estado"])
+            assert not used or text in (YS / f"prompts/final/{used[1]}.txt").read_text(), f"{title}: no coincide con {used[1]}"
+            assert not BANNED.search(text), f"{title}: nombra un estudio, director u obra"
+            items.append({"title": title, "section": f["Sección"], "when": f["Cuándo"], "status": f["Estado"], "text": text})
+        groups.append({"title": group, "items": items})
+    return groups
 
 
 def shot(title, body):
@@ -80,7 +120,6 @@ def template():
     return [{"key": k.strip(), "desc": d} for k, d in rows]
 
 
-YS = ROOT / "produccion/yellow-string"
 FINAL = ["REF_nao", "K_PROLOGUE", "RACE_A", "RACE_B", "K_AFTERMATH", "K_DAWN"]  # orden del corte
 
 
@@ -94,10 +133,15 @@ def production():
 
 
 def main():
-    data = {"references": references(), "board": board(), "template": template(), "production": production()}
+    data = {"references": references(), "board": board(), "template": template(), "production": production(),
+            "tools": tools(), "flow": flow(), "library": library()}
     assert len(data["board"]["shots"]) == 14, "esperaba 14 tipos de plano"
     assert data["board"]["palette"] and data["template"] and data["references"]
     assert len(data["production"]["cues"]) == 5, "esperaba 5 cues de música"
+    tools_ = [i for g in data["tools"]["groups"] for i in g["items"]]
+    assert len(tools_) == 25, "HERRAMIENTAS.md anuncia 25 herramientas"
+    assert all("https://" in i["body"] and len(i["notes"]) == 2 for i in tools_), "cada herramienta lleva enlace, gratis y licencia"
+    assert len(data["flow"]["steps"]) == 10 and data["flow"]["cost"]["rows"]
     out = ROOT / "docs/assets/data.js"
     out.write_text("// Generado por docs/build.py. No editar a mano.\nwindow.STUDIO = "
                    + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")
