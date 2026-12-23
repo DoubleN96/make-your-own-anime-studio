@@ -5,7 +5,13 @@
   const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   // Rutas del repo que tienen página propia en la web.
-  const LOCAL = { "referencias/your_name_visual.md": "tablero.html", "plantillas/README.md": "plantilla.html" };
+  const LOCAL = {
+    "referencias/your_name_visual.md": ["tablero.html", "Tablero visual"],
+    "plantillas/README.md": ["plantilla.html", "Plantilla"],
+    "HERRAMIENTAS.md": ["herramientas.html", "Herramientas"],
+    "produccion/FLUJO.md": ["flujo.html", "Flujo"],
+    "produccion/yellow-string/README.md": ["yellow-string.html", "Caso Yellow String"],
+  };
   const LABELS = { "imdb.com": "IMDb", "filmaffinity.com": "Filmaffinity", "wikipedia.org": "Wikipedia", "youtube.com": "YouTube", "wikidata.org": "Wikidata" };
 
   const label = (url) => {
@@ -27,14 +33,14 @@
     const keep = [];
     const stash = (html) => `\u0000${keep.push(html) - 1}\u0000`;
     let s = src
-      .replace(/`([^`]+)`/g, (_, c) => stash(`<code>${esc(c)}</code>`))
+      .replace(/`([^`]+)`/g, (_, c) => LOCAL[c] ? c : stash(`<code>${esc(c)}</code>`))
       .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+(?:\([^\s)]*\))?[^\s)]*)\)/g, (_, t, u) => stash(`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`))
       .replace(/https?:\/\/[^\s<]+/g, (raw) => {
         const u = trimUrl(raw), rest = raw.slice(u.length);
         if (collect) { collect.push(u); return rest; }
         return stash(`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(label(u))} ↗</a>`) + rest;
       });
-    for (const [path, href] of Object.entries(LOCAL)) s = s.split(path).join(stash(`<a href="${href}">${href === "tablero.html" ? "Tablero visual" : "Plantilla"} →</a>`));
+    for (const [path, [href, name]] of Object.entries(LOCAL)) s = s.split(path).join(stash(`<a href="${href}">${name} →</a>`));
     s = esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
     return s.replace(/\u0000(\d+)\u0000/g, (_, i) => keep[+i])
       .replace(/\s*\(\s*\)/g, "").replace(/\s+([.,;:])/g, "$1").replace(/(?:[.,;:]\s*){2,}/g, (m) => m.trim()[0] + " ");
@@ -78,8 +84,8 @@
   });
 
   // ---------- Referencias ----------
-  function renderRefs(el) {
-    el.innerHTML = D.references.map((g) => {
+  function renderRefs(el, groups) {
+    el.innerHTML = groups.map((g) => {
       const cards = g.items.map((it) => {
         const urls = [];
         // Las URLs pasan a chips/reproductor; quitamos la frase «Tráiler …:» que las presentaba.
@@ -177,10 +183,43 @@
     $("#ys-cues").innerHTML = P.cues.map((c, i) => `<article class="card"><h3>${esc(c.name)} <small>${esc(c.time)}</small></h3>${copyBox(c.text, `cue${i}`)}</article>`).join("");
   }
 
+  // ---------- Herramientas ----------
+  function renderTools() {
+    const T = D.tools;
+    $("#tools-intro").innerHTML = T.intro.map((l) => `<p>${md(l)}</p>`).join("");
+    renderRefs($("#tools"), T.groups);
+    $("#unchecked").innerHTML = md(T.unchecked);
+  }
+
+  // ---------- Flujo ----------
+  function renderFlow() {
+    const F = D.flow, list = (items) => items.map((l) => `<li>${md(l)}</li>`).join("");
+    $("#steps").innerHTML = F.steps.map((s) => `<li><h3>${esc(s.title)}</h3><div>${s.body.map((l) => `<p${l.startsWith("**Puerta") ? ' class="gate"' : ""}>${md(l)}</p>`).join("")}</div></li>`).join("");
+    $("#cost-title").textContent = F.cost.title;
+    $("#cost-note").innerHTML = md(F.cost.note);
+    $("#cost").innerHTML = `<thead><tr>${F.cost.head.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${F.cost.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody>`;
+    $("#variants").innerHTML = list(F.variants);
+    $("#fix-note").innerHTML = md(F.fixes.note);
+    $("#fixes").innerHTML = list(F.fixes.items);
+  }
+
+  // ---------- Biblioteca de prompts ----------
+  function renderLibrary() {
+    $("#library").innerHTML = D.library.map((g, i) => `<section class="ref-group"><h2>${esc(g.title)} <small>${String(g.items.length).padStart(2, "0")}</small></h2><div class="cards${g.items.length > 2 ? " cards--3" : ""}">${
+      g.items.map((p, k) => `<article class="card"><h3>${esc(p.title)}</h3><p>${md(p.when)}</p><div class="note"><b>${md(p.section)}</b><p>${md(p.status)}</p></div>${copyBox(p.text, `lib${i}-${k}`)}</article>`).join("")
+    }</div></section>`).join("");
+  }
+
+  // En móvil el menú se desplaza: deja a la vista la pestaña actual.
+  const tab = $(".nav [aria-current]");
+  if (tab) tab.parentElement.scrollLeft = tab.offsetLeft - tab.parentElement.offsetLeft - 16;
+
   const page = document.body.dataset.page;
-  if (page === "referencias") renderRefs($("#refs"));
+  if (page === "referencias") renderRefs($("#refs"), D.references);
   if (page === "tablero") renderBoard();
-  if (page === "plantilla") renderBuilder();
+  if (page === "plantilla") { renderBuilder(); renderLibrary(); }
+  if (page === "herramientas") renderTools();
+  if (page === "flujo") renderFlow();
   if (page === "yellow-string") renderProduction();
   if (page === "creditos") $("#c-sources").innerHTML = D.board.sources.map((l) => `<li>${md(l)}</li>`).join("");
 })();

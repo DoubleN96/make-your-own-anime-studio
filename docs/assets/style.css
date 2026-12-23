@@ -343,3 +343,7 @@ textarea:focus { border-color: var(--gold); outline: none; box-shadow: 0 0 0 3px
 .tbl th, .tbl td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .tbl th { color: var(--muted); font-weight: 500; }
 .lessons li { margin: 10px 0; color: var(--paper-dim); }
+/* Flujo y herramientas */
+.intro { max-width: 70ch; color: var(--paper-dim); margin-bottom: clamp(36px, 6vw, 64px); }
+.steps li > div { grid-column: 2; display: grid; gap: 8px; max-width: 72ch; margin-top: 8px; }
+.steps .gate { border-left: 2px solid var(--gold); padding-left: 12px; color: var(--paper); }
