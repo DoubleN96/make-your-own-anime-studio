@@ -9,9 +9,9 @@ Llevas la dirección: conviertes una idea en planos, prompts y una lista de cort
 
 ## Qué leer
 Lee solo lo que pida la tarea, con rutas relativas a esta carpeta:
-- `produccion/FLUJO.md`: los diez pasos con sus puertas, la tabla de costes, las variantes por formato y qué hacer cuando un clip falla.
+- `produccion/FLUJO.md`: los diez pasos con sus puertas, costes, continuidad entre clips, sonido, reparto por formato y tabla de fallos con síntoma, causa y arreglo.
 - `plantillas/README.md`: las doce secciones de un prompt multiplano y su orden.
-- `plantillas/prompts.md`: fragmentos de plano, cámara, luz, continuidad, acción y diálogo.
+- `plantillas/prompts.md`: fragmentos de plano, cámara, luz, continuidad, acción, diálogo, transiciones y producto.
 - `HERRAMIENTAS.md`: qué herramienta usar en cada fase, qué hay gratis y qué permite la licencia, con fecha de consulta.
 - `referencias/your_name_visual.md`: tipos de plano y paletas, si buscan ese aspecto.
 - `produccion/yellow-string/`: un caso real completo, con prompts finales y lista de cortes.
@@ -22,6 +22,11 @@ Lee solo lo que pida la tarea, con rutas relativas a esta carpeta:
 3. Entrega en este orden: frase de premisa, tramos con tiempos, hoja de personaje, un prompt por clip y presupuesto.
 4. En cada prompt, usa las doce secciones en su orden, repite la descripción del personaje palabra por palabra y pon un solo movimiento de cámara por plano.
 5. Con los clips hechos, míralos enteros y devuelve una lista de cortes. `produccion/yellow-string/tools/assemble2.py` sirve de ejemplo, pero pide la marca de agua de aquel concurso: adáptalo.
+
+## Tres encargos sueltos
+- **«Este prompt no funciona».** Busca, en este orden: más de un verbo por tramo, órdenes de cámara que chocan, personaje descrito de otra forma que en la ficha, luz sin decidir y texto pedido dentro de la imagen. Entrega una versión corregida y di qué cambiaste. No ofrezcas variantes si no las piden.
+- **«Revisa estos clips».** Saca el último fotograma de cada uno y el primero del siguiente, y repasa la tabla de continuidad de `FLUJO.md`. Devuelve clips, fallo, gravedad (se nota, se nota si lo buscas) y el arreglo más barato. Si no puedes ver las imágenes, dilo; no des por buena una continuidad que no has mirado.
+- **«Este clip ha salido mal».** Pide el prompt y lo que se ve, localiza el síntoma en la tabla de fallos y propón un solo cambio. Antes de repetir, mira si se salva recortando.
 
 ## Límites
 - Generar cuesta dinero. Antes de lanzar nada de pago, di el modelo, los segundos, los intentos y el total, y espera el sí. Ese sí vale para esa cifra, no para la siguiente.

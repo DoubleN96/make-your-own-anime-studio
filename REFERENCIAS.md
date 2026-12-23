@@ -28,7 +28,7 @@ Regla: enlazar y analizar con nuestras palabras. Nunca subir guiones, clips ni m
 - **Your Name (álbum de RADWIMPS):** https://en.wikipedia.org/wiki/Your_Name_(album). Referencia de paleta emocional: piano y cuerdas en los momentos íntimos, himnos de banda en los clímax, y canciones que caen justo en los puntos clave de la historia. Solo como referencia; la música de nuestros vídeos es nuestra, hecha con IA.
 
 ## Kits y recursos
-- **The $0 AI Filmmaker Kit**. Dr. PC7 (@DRPC777). Directorio de 51 herramientas, 145 prompts, lecciones, flujos y skills para cine con IA. https://drpc7.flinger.app/toolkit https://x.com/DRPC777/status/2135315894037274697
-  - **Por qué:** ordena el oficio completo, de la cámara a la entrega, y nos sirvió de lista de partida para el mapa de herramientas (HERRAMIENTAS.md) y las variantes del flujo (produccion/FLUJO.md).
-  - **Qué analizar:** cómo separa cámara, transiciones, luz y acción, y cómo trata la continuidad de personaje como tema propio.
-  - **Acceso:** los títulos se ven sin registro; el contenido se abre siguiendo al autor en X. Solo hemos usado los títulos. No vimos ninguna licencia en la parte abierta, así que enlazamos y no copiamos nada.
+- **The $0 AI Filmmaker Kit**. Dr. PC7 (@DRPC777). Directorio de 51 herramientas, 145 prompts, 24 lecciones, 25 arreglos, 10 flujos y 10 skills para cine con IA. https://drpc7.flinger.app/toolkit https://x.com/DRPC777/status/2135315894037274697
+  - **Por qué:** cubre el oficio completo en fichas de un minuto. Nos sirvió de lista de partida para el mapa de herramientas (HERRAMIENTAS.md) y para ver qué faltaba en el flujo (produccion/FLUJO.md): relevo de fotogramas, revisión de continuidad y más fallos.
+  - **Qué analizar:** el nombre de cada movimiento de cámara y transición. Es un buen vocabulario para pedir un plano sin rodeos.
+  - **Acceso:** gratis; se abre siguiendo al autor en X. No declara licencia, así que aquí hay ideas contadas con nuestras palabras y ejemplos propios, nunca sus textos, prompts ni skills.

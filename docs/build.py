@@ -53,16 +53,9 @@ def tools():
 
 def flow():
     secs = sections((ROOT / "produccion/FLUJO.md").read_text())
-    cost = next(k for k in secs if k.startswith("Cuánto cuesta"))
-    rows = [[c.strip() for c in r.split("|")] for r in re.findall(r"^\|(.+)\|$", secs[cost], re.M)]
-    lines = lambda k: [l for l in secs[k].splitlines() if l.strip()]
-    return {
-        "steps": [{"title": k.split(". ", 1)[1], "body": [l for l in v.splitlines() if l.strip()]}
-                  for k, v in sections(secs["Pasos"], "### ").items()],
-        "cost": {"title": cost, "note": secs[cost].partition("\n")[0], "head": rows[0], "rows": rows[2:]},
-        "variants": [l[2:] for l in lines("Variantes por formato")],
-        "fixes": {"note": lines("Si algo falla")[0], "items": [l[2:] for l in lines("Si algo falla")[1:]]},
-    }
+    return {"steps": [{"title": k.split(". ", 1)[1], "body": [l for l in v.splitlines() if l.strip()]}
+                      for k, v in sections(secs.pop("Pasos"), "### ").items()],
+            "sections": [{"title": k, "body": v} for k, v in secs.items()]}
 
 
 def library():
@@ -141,7 +134,7 @@ def main():
     tools_ = [i for g in data["tools"]["groups"] for i in g["items"]]
     assert len(tools_) == 25, "HERRAMIENTAS.md anuncia 25 herramientas"
     assert all("https://" in i["body"] and len(i["notes"]) == 2 for i in tools_), "cada herramienta lleva enlace, gratis y licencia"
-    assert len(data["flow"]["steps"]) == 10 and data["flow"]["cost"]["rows"]
+    assert len(data["flow"]["steps"]) == 10 and len(data["flow"]["sections"]) == 5
     out = ROOT / "docs/assets/data.js"
     out.write_text("// Generado por docs/build.py. No editar a mano.\nwindow.STUDIO = "
                    + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")

@@ -3,7 +3,7 @@
 
 Los precios y límites cambian a menudo, así que mira el enlace antes de decidir. Esto es un resumen, no asesoría legal. En software libre (GPL, MIT, Apache), la licencia cubre el programa; los modelos y las voces que cargues llevan la suya.
 
-Punto de partida: los títulos visibles del directorio de Dr. PC7 (@DRPC777), https://drpc7.flinger.app/toolkit. Trelby, Kling, Higgsfield y Suno los añadimos nosotros. La selección, la comprobación y los textos son nuestros.
+Punto de partida: el directorio de Dr. PC7 (@DRPC777), https://drpc7.flinger.app/toolkit. Trelby, Kling, Higgsfield y Suno los añadimos nosotros. La selección, la comprobación y los textos son nuestros.
 
 ## 1. Guion y plano
 - **Trelby**. Editor de guion con formato de cine. Importa y exporta Fountain, un formato de guion en texto plano que también sabe leer un agente. https://trelby.org/

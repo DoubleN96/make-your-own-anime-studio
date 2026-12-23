@@ -79,19 +79,19 @@ window.STUDIO = {
    "items": [
     {
      "title": "The $0 AI Filmmaker Kit",
-     "body": "Dr. PC7 (@DRPC777). Directorio de 51 herramientas, 145 prompts, lecciones, flujos y skills para cine con IA. https://drpc7.flinger.app/toolkit https://x.com/DRPC777/status/2135315894037274697",
+     "body": "Dr. PC7 (@DRPC777). Directorio de 51 herramientas, 145 prompts, 24 lecciones, 25 arreglos, 10 flujos y 10 skills para cine con IA. https://drpc7.flinger.app/toolkit https://x.com/DRPC777/status/2135315894037274697",
      "notes": [
       {
        "label": "Por qué",
-       "text": "ordena el oficio completo, de la cámara a la entrega, y nos sirvió de lista de partida para el mapa de herramientas (HERRAMIENTAS.md) y las variantes del flujo (produccion/FLUJO.md)."
+       "text": "cubre el oficio completo en fichas de un minuto. Nos sirvió de lista de partida para el mapa de herramientas (HERRAMIENTAS.md) y para ver qué faltaba en el flujo (produccion/FLUJO.md): relevo de fotogramas, revisión de continuidad y más fallos."
       },
       {
        "label": "Qué analizar",
-       "text": "cómo separa cámara, transiciones, luz y acción, y cómo trata la continuidad de personaje como tema propio."
+       "text": "el nombre de cada movimiento de cámara y transición. Es un buen vocabulario para pedir un plano sin rodeos."
       },
       {
        "label": "Acceso",
-       "text": "los títulos se ven sin registro; el contenido se abre siguiendo al autor en X. Solo hemos usado los títulos. No vimos ninguna licencia en la parte abierta, así que enlazamos y no copiamos nada."
+       "text": "gratis; se abre siguiendo al autor en X. No declara licencia, así que aquí hay ideas contadas con nuestras palabras y ejemplos propios, nunca sus textos, prompts ni skills."
       }
      ]
     }
@@ -584,7 +584,7 @@ window.STUDIO = {
   "intro": [
    "25 herramientas para hacer un corto con IA, ordenadas por fase. Cada ficha se comprobó en su web oficial o en su repositorio el **23/12/2026**: para qué sirve, qué hay gratis y si deja usar el resultado con fines comerciales. No las hemos probado todas: solo decimos «usada» en las que pasaron por YELLOW STRING.",
    "Los precios y límites cambian a menudo, así que mira el enlace antes de decidir. Esto es un resumen, no asesoría legal. En software libre (GPL, MIT, Apache), la licencia cubre el programa; los modelos y las voces que cargues llevan la suya.",
-   "Punto de partida: los títulos visibles del directorio de Dr. PC7 (@DRPC777), https://drpc7.flinger.app/toolkit. Trelby, Kling, Higgsfield y Suno los añadimos nosotros. La selección, la comprobación y los textos son nuestros."
+   "Punto de partida: el directorio de Dr. PC7 (@DRPC777), https://drpc7.flinger.app/toolkit. Trelby, Kling, Higgsfield y Suno los añadimos nosotros. La selección, la comprobación y los textos son nuestros."
   ],
   "unchecked": "Las otras 30 entradas del directorio de Dr. PC7 no están aquí porque no las hemos revisado. Eso no significa que sean malas. Pixabay (efectos de sonido) sí lo intentamos: su página de licencia rechazó la consulta automática.",
   "groups": [
@@ -1004,6 +1004,7 @@ window.STUDIO = {
     "title": "Animática",
     "body": [
      "Coloca dibujos o imágenes fijas sobre una música provisional, con la duración real. Un monigote vale.",
+     "Dibuja el instante en que la acción arranca, que es el que servirá de primer fotograma.",
      "**Puerta:** la historia se entiende sin explicar nada. Aquí se corrigen el ritmo y el orden, no en el paso 7."
     ]
    },
@@ -1020,6 +1021,7 @@ window.STUDIO = {
     "body": [
      "Genera el clip más difícil, no el más bonito, en el modelo o la resolución más baratos. Lo que se prueba es la acción y la cara, no el detalle.",
      "**Aprendido:** comprueba también que el plan y las reglas te dejan generar ahí. En el proyecto del concurso, la prueba gratuita tenía bloqueados los modelos de vídeo.",
+     "Si dudas entre dos modelos, dales el mismo plano y el mismo prompt, y elige por la cara y el peso del cuerpo.",
      "**Puerta:** la acción se lee en 720p. Si falla dos veces, cambia el prompt o parte el plano; no subas de modelo a ciegas."
     ]
    },
@@ -1027,8 +1029,9 @@ window.STUDIO = {
     "title": "Generación final",
     "body": [
      "Clips de 10 a 15 s con varios planos dentro, escritos con la plantilla (`plantillas/README.md`) y con la hoja de personaje como referencia. Uno a uno: mira cada resultado antes de lanzar el siguiente.",
+     "Cuando partes de una imagen, el aspecto ya está decidido: el prompt cuenta solo qué se mueve, cómo y qué hace la cámara. Repetir la descripción del decorado invita al modelo a redibujarlo.",
      "**Aprendido:** los clips largos con planos dentro nos rindieron más que trece clips de 5 s: menos cortes que casar y un personaje más estable.",
-     "**Puerta:** tras cada clip, apunta lo gastado y lo que queda. Si pasas de la mitad del saldo sin la mitad de la pieza, para y replantea."
+     "**Puerta:** tras cada clip, apunta prompt, modelo, créditos y segundos que sirven. El precio real es créditos entre segundos aprovechados. Si pasas de la mitad del saldo sin la mitad de la pieza, para y replantea."
     ]
    },
    {
@@ -1055,72 +1058,28 @@ window.STUDIO = {
     ]
    }
   ],
-  "cost": {
-   "title": "Cuánto cuesta una pieza de 75 s",
-   "note": "Créditos de Higgsfield para cinco clips de 15 s, con los precios por cada 5 s vistos en https://higgsfield.ai/pricing el 23/12/2026. Hay ofertas temporales que no contamos. Comprueba la duración máxima de cada modelo.",
-   "head": [
-    "Modelo",
-    "Un clip de 15 s",
-    "Cinco clips",
-    "Con tres intentos"
-   ],
-   "rows": [
-    [
-     "Wan 3.0, 480p",
-     "11,25",
-     "56,25",
-     "168,75"
-    ],
-    [
-     "Kling 4.0 Flash, 720p",
-     "22,5",
-     "112,5",
-     "337,5"
-    ],
-    [
-     "Happy Wan, 720p",
-     "30",
-     "150",
-     "450"
-    ],
-    [
-     "Kling 4.0, 720p",
-     "37,5",
-     "187,5",
-     "562,5"
-    ],
-    [
-     "Kling 4.0, 1080p",
-     "56,25",
-     "281,25",
-     "843,75"
-    ],
-    [
-     "Seedance 2.5, 1080p",
-     "240",
-     "1.200",
-     "3.600"
-    ]
-   ]
-  },
-  "variants": [
-   "**Corto de anime (60–90 s):** los diez pasos. Un personaje, un motivo visual y un final que cambie el significado del principio.",
-   "**Tráiler (30–45 s):** promesa, problema y pregunta sin responder. Primero la música, porque los cortes caen en ella; guarda el mejor plano para antes del título.",
-   "**Anuncio de producto (15–30 s):** un gesto que muestre para qué sirve, un detalle y el producto quieto. Usa fotos reales como referencia y pon el logotipo y el texto en el montaje, nunca en el prompt.",
-   "**Videoclip (lo que dure la canción):** marca antes los golpes y repite dos o tres decorados con cambios. Comprueba que tienes derechos sobre el tema.",
-   "**Vertical para redes (15–30 s):** la acción empieza en el primer fotograma, con el sujeto centrado y espacio libre abajo para los botones. Escribe el prompt ya en 9:16; recortar un 16:9 tira casi todo el encuadre."
-  ],
-  "fixes": {
-   "note": "Prueba en este orden, de más barato a más caro: recortar, tapar con otro plano, retocar un fotograma, repetir en baja resolución y, al final, repetir en alta.",
-   "items": [
-    "**La cara cambia:** vuelve a la hoja de personaje, copia la descripción exacta y acerca menos la cámara.",
-    "**La acción es confusa:** demasiadas cosas por tramo. Un verbo por plano y un destino claro.",
-    "**Los pies patinan:** describe el apoyo y el peso («planta el pie, el talón baja») o encuadra de rodilla para arriba.",
-    "**La cámara se pierde:** un solo movimiento por plano, con principio y final.",
-    "**El color salta entre clips:** repite la misma línea de luz en todos y termina de igualar en el montaje.",
-    "**Aparecen letras inventadas:** pide superficies lisas y añade los textos en el montaje."
-   ]
-  }
+  "sections": [
+   {
+    "title": "Cuánto cuesta una pieza de 75 s",
+    "body": "Créditos de Higgsfield para cinco clips de 15 s, con los precios por cada 5 s vistos en https://higgsfield.ai/pricing el 23/12/2026. Hay ofertas temporales que no contamos. Comprueba la duración máxima de cada modelo.\n\n| Modelo | Un clip de 15 s | Cinco clips | Con tres intentos |\n|---|---|---|---|\n| Wan 3.0, 480p | 11,25 | 56,25 | 168,75 |\n| Kling 4.0 Flash, 720p | 22,5 | 112,5 | 337,5 |\n| Happy Wan, 720p | 30 | 150 | 450 |\n| Kling 4.0, 720p | 37,5 | 187,5 | 562,5 |\n| Kling 4.0, 1080p | 56,25 | 281,25 | 843,75 |\n| Seedance 2.5, 1080p | 240 | 1.200 | 3.600 |"
+   },
+   {
+    "title": "Continuidad entre clips",
+    "body": "Los modelos no recuerdan el clip anterior. La continuidad la llevas tú, con tres cosas: una ficha que no cambia, un fotograma que pasa de un clip al siguiente y una revisión por parejas.\n\n**La ficha.** Cara, pelo, ropa y una marca pequeña con su lado («lunar bajo el ojo izquierdo»). Se pega siempre idéntica: un sinónimo ya es otro vestuario. Debajo, una línea que sí cambia por clip: qué lleva en cada mano, qué tiene roto, mojado o sucio, y hacia qué lado avanza.\n\n**El relevo.** Si dos clips van seguidos, guarda el último fotograma nítido del primero y úsalo como imagen inicial del segundo. Si el modelo admite también fotograma final, dale los dos: tiene menos que inventar. Funciona cuando las dos poses están cerca; si entre ellas hay medio decorado de distancia, el cuerpo se deforma por el camino. Cada relevo arrastra pequeños errores, así que vuelve a la hoja de personaje cada dos o tres.\n\n**La revisión.** Pon juntos el final de un clip y el principio del siguiente, y busca estas seis cosas:\n\n| Qué miras | Error típico | Arreglo más barato |\n|---|---|---|\n| Cara y marca | El lunar salta de lado | Comprobar si el clip está volteado; si no, repetir ese tramo |\n| Manos y objetos | La llave cambia de mano | Cortar antes o meter un plano detalle |\n| Estado | La ropa mojada aparece seca | Añadir el estado a la ficha y repetir |\n| Dirección | Corre hacia la derecha y luego hacia la izquierda | Voltear el clip, si no hay letras ni marcas |\n| Mirada | Dos personas hablan y las dos miran al mismo lado | Voltear uno o insertar un plano de los dos |\n| Luz | El sol cambia de lado | Igualar el color no lo arregla: separar los clips con otro plano |\n\nDos comandos de FFmpeg para esto. El primero guarda el último fotograma; el segundo hace una hoja con un fotograma por segundo de un clip de 15 s:\n\n```\nffmpeg -sseof -0.2 -i clip.mp4 -update 1 ultimo.png\nffmpeg -i clip.mp4 -vf \"fps=1,scale=320:-1,tile=5x3\" -frames:v 1 hoja.png\n```"
+   },
+   {
+    "title": "Sonido por capas",
+    "body": "Monta el sonido de abajo arriba y escucha cada capa sola antes de añadir la siguiente. Los clips generados traen un ambiente distinto cada uno; la primera capa es la que los convierte en el mismo lugar.\n- **Lugar:** un ambiente continuo por escena, que pasa por debajo de los cortes sin interrumpirse.\n- **Cuerpo:** pasos, ropa, respiración. Solo lo que el ojo espera oír.\n- **Golpes:** uno por momento importante, clavado en el fotograma del contacto.\n- **Voz:** por encima de todo. Baja la música mientras hablan.\n- **Música y silencio:** decide primero dónde calla. En YELLOW STRING, el vacío después de ganar lo cuenta el silencio.\n\nSi el modelo genera audio, dirígelo: qué suena, desde qué lado y a qué distancia. Si la imagen sirve y el sonido no, quédate la imagen y sustituye el sonido."
+   },
+   {
+    "title": "Formatos",
+    "body": "Los tiempos son un punto de partida nuestro, no una norma. Cada formato cambia el reparto, no el método.\n\n### Anuncio de producto · 15 s\n- **0–2 s:** el problema en marcha, sin presentación. Una mano golpea una linterna que no enciende.\n- **2–7 s:** el producto lo resuelve en un gesto y en un solo plano.\n- **7–11 s:** el detalle que justifica el precio: un cierre, una textura, un sonido.\n- **11–15 s:** producto quieto y aire alrededor para el logotipo y la frase, que se ponen en el montaje.\n- **Trampa:** el modelo cambia botones y proporciones. Parte de una foto real y compara el último fotograma con ella.\n\n### Tráiler · 40 s\n- **0–10 s:** un mundo normal y alguien que quiere algo.\n- **10–25 s:** lo que se lo impide, en planos cada vez más cortos.\n- **25–33 s:** silencio y una sola imagen que no se explica.\n- **33–40 s:** título y, si acaso, un último plano de dos segundos.\n- **Trampa:** contar el final. Si el tráiler responde a su propia pregunta, sobra la película.\n\n### Corto de anime · 75 s\n- **0–15 s:** el motivo visual cuando todavía significa algo bueno.\n- **15–45 s:** el esfuerzo. Aquí va el movimiento caro.\n- **45–55 s:** la victoria o la pérdida, con el único plano a cámara lenta.\n- **55–75 s:** el mismo motivo, con el significado cambiado.\n- **Trampa:** animarlo todo. Un plano casi quieto, con pelo y tela en movimiento, descansa la vista y cuesta menos de acertar.\n\n### Explicativo · 45 s\n- **0–5 s:** la pregunta, dicha como la diría quien no sabe del tema.\n- **5–30 s:** una sola metáfora física de principio a fin. Si la memoria es un almacén, no la cambies a mitad por una autopista.\n- **30–40 s:** el resultado, en el mismo sitio donde empezó.\n- **40–45 s:** la frase para recordar.\n- **Trampa:** pedir diagramas y rótulos al modelo de vídeo. Los datos, las flechas y los textos se dibujan en el montaje. Graba antes la voz: ella marca los tiempos.\n\n### Redes en vertical · 20 s\n- **0–1 s:** algo a medio pasar. Nada de fundidos ni de logotipo.\n- **1–12 s:** consecuencia tras consecuencia, con un cambio de plano cada dos o tres segundos.\n- **12–18 s:** el giro o la respuesta.\n- **18–20 s:** un final que enlace con el primer fotograma, para que vuelva a empezar sin salto.\n- **Trampa:** tapar la acción con la interfaz. Deja libres el tercio inferior y el borde derecho, y revisa la pieza dentro de la aplicación.\n\n### Videoclip · lo que dure la canción\n- **Antes de generar:** marca en la canción los golpes y los cambios de parte.\n- **Estrofa:** pocos planos, largos, en un decorado.\n- **Estribillo:** el decorado contrario y cortes en los golpes.\n- **Última vuelta:** los dos mundos se mezclan.\n- **Trampa:** labios cantando. Evita el primer plano de la boca, y comprueba que tienes derechos sobre el tema."
+   },
+   {
+    "title": "Si algo falla",
+    "body": "De más barato a más caro: recortar, tapar con otro plano, arreglar en el montaje, repetir solo el tramo malo desde el último fotograma bueno, repetir entero en baja resolución y, al final, en alta. Cambia una sola cosa por intento; si cambias tres, no sabrás cuál funcionó. Las causas son las más probables según nuestro criterio: de esta lista, en YELLOW STRING solo tenemos documentado el cambio de cara.\n\n### Personaje\n| Síntoma | Causa probable | Qué cambiar |\n|---|---|---|\n| La cara cambia | No hay referencia, o la cabeza gira deprisa y el modelo la reinventa | Hoja de personaje y ficha idéntica; si el giro no cuenta nada, que ocurra fuera de cuadro |\n| La ropa cambia | «Chaqueta oscura» admite mil chaquetas, y cada clip elige la suya | Escribirla como en una tintorería: «cazadora vaquera gris, cremallera rota, parche en el codo derecho» |\n| Dos personajes se intercambian | Se parecen o se cruzan | Siluetas y colores opuestos, un lado fijo para cada uno y ningún cruce |\n| Dedos de más | Mano grande en cuadro haciendo algo fino | Corregir la imagen inicial; mano apoyada o cerrada sobre un objeto |\n| Piel de plástico (imagen realista) | La imagen inicial ya salía retocada, y el vídeo lo exagera | Rehacer la imagen con pecas, ojeras o sudor; el clip hereda lo que ve |\n\n### Movimiento\n| Síntoma | Causa probable | Qué cambiar |\n|---|---|---|\n| Los pies patinan | Falta contar el apoyo, o la cámara va a otra velocidad | Describir talón, peso y ritmo; cámara a su paso, o encuadre por encima de la rodilla |\n| Cuerpo de goma | Mucha acción para tan pocos segundos | Menos verbos, peso explícito y clip más corto |\n| Los objetos flotan | No se ve el contacto en la imagen inicial | Empezar con el objeto ya agarrado y decir con qué mano |\n| Todo va a cámara lenta | Adjetivos como «épico» o «elegante», o poca acción para la duración | Decir «a velocidad real» y en cuántos segundos ocurre; acelerar en el montaje |\n| Acción confusa | Varios verbos en el mismo tramo | Preparación, golpe y consecuencia, cada uno con su tiempo |\n| Animación tiesa | Solo se mueve el cuerpo | Añadir lo que llega tarde: pelo, mangas, polvo; dejar una pausa al final |\n| La cámara se pierde | Dos órdenes que chocan, o ninguna | Un movimiento con principio y final, o «cámara fija» |\n\n### Imagen\n| Síntoma | Causa probable | Qué cambiar |\n|---|---|---|\n| El fondo tiembla | Demasiado detalle pequeño: hojas, ventanas, gente | Simplificar o desenfocar la imagen inicial; si no basta, separar al personaje y poner un fondo fijo |\n| Letras o logotipos rotos | El modelo dibuja formas, no escribe | Superficies lisas en el prompt y texto real en el montaje |\n| El brillo late | Hay un neón, una llama o un sol entre hojas que el modelo no sabe repetir igual | Sacar esa fuente de cuadro. Si el clip ya está pagado, probar el filtro `deflicker` de FFmpeg |\n| El color salta entre clips | «Atardecer» es naranja en un clip y rosa en el siguiente | Elegir un clip como patrón y llevar los demás hacia él; en el próximo prompt, nombrar el tono y no la hora |\n| Horizonte torcido | La imagen inicial ya estaba inclinada, o se pidió cámara al hombro | Poner una línea recta sobre la imagen antes de animar; si ya está hecho, enderezar pierde algo de borde |\n| Al ampliar se ensucia | El programa inventa detalle donde solo había compresión | Probar tres segundos con caras y con pelo antes del clip entero; si empeora, entregar en 1080p sin complejos |\n\n### Corte y sonido\n| Síntoma | Causa probable | Qué cambiar |\n|---|---|---|\n| El corte da un tirón | La forma o el movimiento no continúan | Cortar en mitad del gesto y colocar al sujeto en el mismo punto del cuadro |\n| Avanza al revés | Nadie escribió la dirección | Fijar el lado en la ficha; voltear el clip si no hay letras |\n| El bucle se nota | El último gesto queda a medias y el primero empieza de cero | Hacer que la pieza acabe en la postura del arranque, o esconder el salto detrás de algo que tape el cuadro |\n| Los labios no cuadran | Frase larga o dos personas a la vez | Una frase corta, un hablante; o contar la frase desde quien escucha |\n| Voz con ruido | El modelo mezcló voz y ambiente | Generar la voz aparte y poner el ambiente por debajo |\n| Créditos tapados | Texto pegado al borde o bajo la interfaz | Margen de un 10 % y prueba en el móvil |"
+   }
+  ]
  },
  "library": [
   {
@@ -1172,6 +1131,13 @@ window.STUDIO = {
      "when": "el personaje entiende algo.",
      "status": "Sin probar",
      "text": "one slow push-in from waist-up to face over four seconds, eye level, no pan and no tilt; the camera settles and holds still while [her expression changes from polite to certain]."
+    },
+    {
+     "title": "Descubrir en la segunda mitad",
+     "section": "SHOTS",
+     "when": "esconder algo y enseñarlo tarde. Deja un segundo quieto al final.",
+     "status": "Sin probar",
+     "text": "0:00-0:03 the frame is filled by [the dark hull of a fishing boat], the camera sliding right along its peeling paint.\n0:03-0:06 the hull ends and [a flooded train station, every lamp still lit] opens up behind it.\n0:06-0:07 the camera rests; only the water moves."
     }
    ]
   },
@@ -1224,6 +1190,27 @@ window.STUDIO = {
      "when": "heridas, barro o ropa rota que deben seguir en el clip siguiente.",
      "status": "Sin probar",
      "text": "state carried over from the previous clip: [left sleeve torn at the elbow, dried mud on the right cheek, hair wet]; these marks stay on the same side in every shot and never heal or move; [NAME] always faces screen right."
+    },
+    {
+     "title": "Vueltas y gestos",
+     "section": "prompt de imagen, después de aprobar la cara",
+     "when": "el personaje saldrá de espaldas o tendrá primeros planos.",
+     "status": "Sin probar",
+     "text": "Two-row reference sheet of the character in the attached image, identical face, hair and clothes in every drawing. Top row, full body at the same height: facing us, turned halfway, profile, from behind. Bottom row, head only: [holding back a laugh], [listening without believing it], [out of breath], [about to cry and refusing to]. Flat grey backdrop, even light, no writing anywhere."
+    },
+    {
+     "title": "Relevo desde el último fotograma",
+     "section": "SHOTS, con la imagen guardada como fotograma inicial",
+     "when": "el clip continúa justo donde acabó el anterior.",
+     "status": "Sin probar",
+     "text": "Continue from the supplied image without redesigning anything in it. [NAME] is already mid-stride towards screen right at an even jog; she keeps that pace for two steps, slows, and rests [her left hand] on [the gate]. The camera keeps drifting right at the speed it already had and stops when she stops."
+    },
+    {
+     "title": "Dos personajes sin confundirse",
+     "section": "CHARACTERS",
+     "when": "hay dos personas en el mismo plano.",
+     "status": "Sin probar",
+     "text": "SCREEN LEFT for the whole clip: [IRIA], tall, cropped white hair, long red raincoat. SCREEN RIGHT for the whole clip: [BRUNO], short and broad, black curls, mustard jumper. A table stands between them; neither crosses it or walks behind the other."
     }
    ]
   },
@@ -1243,6 +1230,13 @@ window.STUDIO = {
      "when": "una pelea o un salto que tiene que leerse a la primera.",
      "status": "Sin probar",
      "text": "0:00-0:02 anticipation: [the swordswoman] sinks onto her back foot, blade low, dust lifting around her heel.\n0:02-0:03 strike: one rising diagonal cut from lower left to upper right, a single smear frame, no other movement in frame.\n0:03-0:05 consequence: both fighters stand still, back to back; a beat later [the rival's lantern] splits in two and drops."
+    },
+    {
+     "title": "De una pose a otra",
+     "section": "SHOTS, con fotograma inicial y final",
+     "when": "un gesto exacto entre dos dibujos ya aprobados.",
+     "status": "Sin probar",
+     "text": "From the first image to the last in one unbroken gesture: [she lifts the mask from her face with her right hand and lowers it to her chest]. Her elbow leads, the ribbon trails and settles last. Feet planted, background untouched, fixed camera."
     }
    ]
   },
@@ -1262,6 +1256,32 @@ window.STUDIO = {
      "when": "quieres elegir la voz después. La boca no se ve, así que no hay labios que casar.",
      "status": "Sin probar",
      "text": "over-the-shoulder shot from behind [MARA], her face turned away and never visible while she talks; [TEO] listens in focus, mouth closed, his expression softening halfway through.\nAUDIO: no voices; room tone, rain on the window, a chair creaking once."
+    },
+    {
+     "title": "Sonido con sitio",
+     "section": "AUDIO",
+     "when": "el modelo genera audio y quieres que se note el espacio.",
+     "status": "Sin probar",
+     "text": "AUDIO: steady drizzle on a tin roof overhead, constant from start to end. A bicycle bell passes far off, right to left. At 0:03, close and centred, [a match strikes]. Nobody speaks and there is no music."
+    }
+   ]
+  },
+  {
+   "title": "Transiciones y producto",
+   "items": [
+    {
+     "title": "Paso por detrás de un objeto",
+     "section": "SHOTS, en dos clips",
+     "when": "cambiar de lugar o de época sin corte visible. El cambio cae cuando el cuadro está tapado.",
+     "status": "Sin probar",
+     "text": "CLIP A, last second: the camera slides right until [a stone column] covers the whole frame in flat shadow.\nCLIP B, first second: the same flat shadow slides off to the left at the same speed, uncovering [the same courtyard forty years later, overgrown]."
+    },
+    {
+     "title": "Producto quieto con aire",
+     "section": "SHOTS, con una foto real como referencia",
+     "when": "último plano de un anuncio. El logotipo y la frase entran en el montaje.",
+     "status": "Sin probar",
+     "text": "[The enamel lantern] exactly as in the reference photo, same proportions, same three rivets, standing on [wet slate] in the left third. A strip of light crosses the enamel once, from base to handle, then everything is still for two seconds. The right two thirds stay empty and dark, every surface blank."
     }
    ]
   }
